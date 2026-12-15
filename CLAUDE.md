@@ -22,7 +22,7 @@ Une session cloud ne voit que la partie publique : ni les PDF, ni les fichiers p
 - Phrases courtes, vocabulaire de l'enseignement des mathématiques, typographie française.
 - Toute citation est relevée dans le texte d'origine, entre guillemets, avec sa page. Ne jamais citer un auteur d'après une source secondaire sans le dire (« cité par »).
 - L'usage de l'IA générative doit être déclaré dans le TSNR et le portfolio (exigence du cadrage). Garder l'avertissement en tête du `README.md`.
-- Le dépôt est aussi un site web (GitHub Pages, `_config.yml`) : le `README.md` en est l'accueil. Les liens entre pages sont des liens Markdown relatifs vers les `.md` (avec ancre si besoin, au format des titres GitHub) ; chaque page commence et finit par la barre de navigation commune. Une nouvelle page s'ajoute à cette barre dans toutes les pages et à la partie 11 du README. Pas de `{{` ni de `{%` dans les `.md` (Jekyll les interprète).
+- Le dépôt est aussi un site web (GitHub Pages, `_config.yml`) : le `README.md` en est l'accueil. Les liens entre pages sont des liens Markdown relatifs vers les `.md` (avec ancre si besoin, au format des titres GitHub) ; chaque page commence et finit par la barre de navigation commune. Sur le site, une barre de navigation fixe (`_layouts/default.html`, liste `navigation` de `_config.yml`) remplace ces lignes. Une nouvelle page s'ajoute à la barre Markdown de toutes les pages, à la liste `navigation` et à la partie 11 du README. Pas de `{{` ni de `{%` dans les `.md` (Jekyll les interprète).
 - Tenir à jour le `README.md` (date de l'état, sommaire, calendrier, prochaines étapes) après chaque avancée, sans dupliquer le détail des autres fichiers : y renvoyer.
 
 ## Annoter un article (en local)

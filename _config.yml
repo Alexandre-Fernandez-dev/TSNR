@@ -9,3 +9,13 @@ lang: fr
 exclude:
   - CLAUDE.md
   - 2_Recherches/Annotation/
+# Barre de navigation du site (_layouts/default.html). Une nouvelle page s'ajoute ici.
+navigation:
+  - titre: Accueil
+    url: /
+  - titre: Cadrage
+    url: /1_Cadrage/Cadrage_et_choix_du_sujet.html
+  - titre: Cours du 01/12
+    url: /1_Cadrage/Cours_differenciation_01-12_resume.html
+  - titre: Notes de lecture
+    url: /2_Recherches/Notes_de_lecture.html
