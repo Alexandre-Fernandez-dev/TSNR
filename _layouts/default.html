@@ -1,12 +1,22 @@
 <!DOCTYPE html>
-<html lang="{{ site.lang | default: 'fr' }}">
+<html lang="{{ site.lang | default: 'fr' }}" data-theme="{{ site.couleurs.defaut | default: 'bleu' }}">
   <head>
     <meta charset="UTF-8">
 {% seo %}
+    <script>
+      // Couleur choisie par le visiteur (menu de la barre), appliquée avant l'affichage.
+      (function () {
+        try {
+          var t = localStorage.getItem('tsnr-couleur');
+          var connues = [{% for c in site.couleurs.liste %}'{{ c.id }}'{% unless forloop.last %}, {% endunless %}{% endfor %}];
+          if (t && connues.indexOf(t) !== -1) document.documentElement.setAttribute('data-theme', t);
+        } catch (e) {}
+      })();
+    </script>
     <link rel="preconnect" href="https://fonts.gstatic.com">
     <link rel="preload" href="https://fonts.googleapis.com/css?family=Open+Sans:400,700&display=swap" as="style" type="text/css" crossorigin>
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#155799">
+    <meta name="theme-color" content="#1d3f72">
     <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
     <link rel="stylesheet" href="{{ '/assets/css/perso.css?v=' | append: site.github.build_revision | relative_url }}">
   </head>
@@ -15,31 +25,144 @@
 
     <nav class="barre" aria-label="Pages du dossier">
       <a class="marque" href="{{ '/' | relative_url }}">{{ site.nom_court }}</a>
-      <ul>
+      <ul class="pages">
         {%- for item in site.navigation %}
         <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} class="actif" aria-current="page"{% endif %}><span class="long">{{ item.titre }}</span><span class="court">{{ item.court }}</span></a></li>
         {%- endfor %}
       </ul>
+      <div class="outils">
+        <a class="outil" href="{{ site.github.repository_url }}" title="Voir les sources sur GitHub">
+          <svg viewBox="0 0 16 16" width="17" height="17" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+          <span class="long">GitHub</span><span class="lecteur">Voir les sources sur GitHub</span>
+        </a>
+        <details class="couleurs">
+          <summary class="outil" title="Couleurs du site">
+            <svg viewBox="0 0 16 16" width="17" height="17" aria-hidden="true"><circle cx="8" cy="8" r="6.6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 1.4a6.6 6.6 0 0 1 0 13.2z" fill="currentColor"/></svg>
+            <span class="lecteur">Couleurs du site</span>
+          </summary>
+          <div class="couleurs-liste" role="group" aria-label="Couleurs du site">
+            {%- for c in site.couleurs.liste %}
+            <button type="button" data-couleur="{{ c.id }}"><span class="pastille" aria-hidden="true"></span>{{ c.nom }}</button>
+            {%- endfor %}
+          </div>
+        </details>
+      </div>
     </nav>
 
-    <main id="content" class="main-content" role="main">
-      {{ content }}
+    <div class="page">
+      <aside class="sommaire-cote" aria-label="Sur cette page"></aside>
+      <main id="content" class="main-content" role="main">
+        {{ content }}
 
-      <footer class="site-footer">
-        <span class="site-footer-owner">{{ site.description }}. Sources des pages : <a href="{{ site.github.repository_url }}">dépôt GitHub</a>.</span>
-      </footer>
-    </main>
+        <footer class="site-footer">
+          <span class="site-footer-owner">{{ site.description }}. Sources des pages : <a href="{{ site.github.repository_url }}">dépôt GitHub</a>.</span>
+        </footer>
+      </main>
+    </div>
+
+    <a class="haut" href="#" aria-label="Haut de page" title="Haut de page">↑</a>
 
     <script>
-      // Sur le site, la barre du haut remplace les lignes de navigation écrites dans les .md
-      // (elles restent utiles quand on lit les fichiers sur github.com).
-      document.querySelectorAll('.main-content > p').forEach(function (p) {
-        var t = p.textContent;
-        if (t.indexOf('Accueil') === -1 || t.indexOf('Notes de lecture') === -1 || t.indexOf(' · ') === -1) return;
-        var avant = p.previousElementSibling, apres = p.nextElementSibling;
-        if (avant && avant.tagName === 'HR' && (!apres || apres.tagName === 'FOOTER')) avant.remove();
-        p.remove();
-      });
+      (function () {
+        var racine = document.documentElement, contenu = document.querySelector('.main-content');
+
+        // 1. Sur le site, la barre du haut remplace les lignes de navigation écrites dans les .md
+        //    (elles restent utiles quand on lit les fichiers sur github.com).
+        contenu.querySelectorAll(':scope > p').forEach(function (p) {
+          var t = p.textContent;
+          if (t.indexOf('Accueil') === -1 || t.indexOf('Notes de lecture') === -1 || t.indexOf(' · ') === -1) return;
+          var avant = p.previousElementSibling, apres = p.nextElementSibling;
+          if (avant && avant.tagName === 'HR' && (!apres || apres.tagName === 'FOOTER')) avant.remove();
+          p.remove();
+        });
+
+        // 2. Couleurs : menu de la barre, choix gardé dans le navigateur.
+        var menu = document.querySelector('.couleurs'), meta = document.querySelector('meta[name="theme-color"]');
+        function appliquer(id) {
+          racine.setAttribute('data-theme', id);
+          menu.querySelectorAll('button').forEach(function (b) {
+            b.setAttribute('aria-pressed', b.getAttribute('data-couleur') === id ? 'true' : 'false');
+          });
+          var c = getComputedStyle(racine).getPropertyValue('--meta').trim();
+          if (c) meta.setAttribute('content', c);
+        }
+        appliquer(racine.getAttribute('data-theme'));
+        menu.querySelectorAll('button').forEach(function (b) {
+          b.addEventListener('click', function () {
+            var id = b.getAttribute('data-couleur');
+            appliquer(id);
+            try { localStorage.setItem('tsnr-couleur', id); } catch (e) {}
+            menu.open = false;
+          });
+        });
+        document.addEventListener('click', function (e) { if (menu.open && !menu.contains(e.target)) menu.open = false; });
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape') menu.open = false; });
+
+        // 3. Sommaire sur le côté (grands écrans) : titres de niveau 2, et de niveau 3 sous la partie lue.
+        var titres = Array.prototype.filter.call(contenu.querySelectorAll('h2[id], h3[id]'), function (h) {
+          return h.id !== 'sommaire';
+        });
+        var nb2 = titres.filter(function (h) { return h.tagName === 'H2'; }).length;
+        var cote = document.querySelector('.sommaire-cote'), liens = [];
+        if (nb2 >= 3) {
+          document.querySelector('.page').classList.add('avec-sommaire');
+          var sommaireTexte = document.getElementById('sommaire');
+          if (sommaireTexte) {
+            sommaireTexte.classList.add('sommaire-texte');
+            if (sommaireTexte.nextElementSibling) sommaireTexte.nextElementSibling.classList.add('sommaire-texte');
+          }
+          var titre = document.createElement('p');
+          titre.className = 'sommaire-titre';
+          titre.textContent = 'Sur cette page';
+          var liste = document.createElement('ol'), partie = null;
+          titres.forEach(function (h) {
+            var texte = h.textContent.trim(), coupe = texte.split(' — ');
+            if (coupe.length > 1 && /\(\d{4}\)$/.test(coupe[0])) texte = coupe[0];
+            var li = document.createElement('li'), a = document.createElement('a');
+            a.href = '#' + h.id;
+            a.textContent = texte;
+            a.title = h.textContent.trim();
+            li.appendChild(a);
+            if (h.tagName === 'H2' || !partie) {
+              liste.appendChild(li);
+              partie = li;
+            } else {
+              var sous = partie.querySelector('ol');
+              if (!sous) { sous = document.createElement('ol'); partie.appendChild(sous); }
+              sous.appendChild(li);
+            }
+            liens.push({ titre: h, lien: a, partie: partie });
+          });
+          cote.appendChild(titre);
+          cote.appendChild(liste);
+        }
+
+        // 4. Partie en cours de lecture (sommaire) et bouton « haut de page ».
+        var haut = document.querySelector('.haut'), attente = false;
+        function suivre() {
+          attente = false;
+          haut.classList.toggle('visible', window.scrollY > window.innerHeight);
+          if (!liens.length) return;
+          var courant = null;
+          liens.forEach(function (l) { if (l.titre.getBoundingClientRect().top < 90) courant = l; });
+          liens.forEach(function (l) {
+            l.lien.classList.toggle('actif', l === courant);
+            l.partie.classList.toggle('ouvert', !!courant && l.partie === courant.partie);
+          });
+          if (courant) {
+            var r = courant.lien.getBoundingClientRect(), rc = cote.getBoundingClientRect();
+            if (r.top < rc.top || r.bottom > rc.bottom) cote.scrollTop += r.top - rc.top - rc.height / 3;
+          }
+        }
+        window.addEventListener('scroll', function () {
+          if (!attente) { attente = true; window.requestAnimationFrame(suivre); }
+        }, { passive: true });
+        suivre();
+        haut.addEventListener('click', function (e) {
+          e.preventDefault();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      })();
     </script>
   </body>
 </html>

@@ -1,33 +1,136 @@
 /* Retouches du thème Cayman pour le site du TSNR (chargé après style.css par _layouts/default.html). */
 
-/* Barre du haut : nom du dossier et pages, sur une seule ligne, fixée en haut. */
-html { scroll-padding-top: 3.5rem; }
-.barre { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: .5rem 1rem;
-         padding: .4rem 1.25rem; background-color: #155799;
-         background-image: linear-gradient(120deg, #155799, #159957); box-shadow: 0 1px 4px rgba(0,0,0,.25); }
-.barre .marque { margin-right: auto; color: #fff; font-weight: 700; white-space: nowrap; text-decoration: none; }
-.barre .marque:hover { text-decoration: none; opacity: .9; }
-.barre ul { display: flex; gap: .25rem; margin: 0; padding: 0; list-style: none; }
-.barre ul a { display: block; padding: .3rem .7rem; border-radius: .3rem; font-size: .95rem; white-space: nowrap;
-              color: rgba(255,255,255,.92); text-decoration: none; }
-.barre ul a:hover { background: rgba(255,255,255,.18); color: #fff; text-decoration: none; }
-.barre ul a.actif { background: #fff; color: #155799; font-weight: 700; }
-.court { display: none; }
-@media screen and (max-width: 64em) { .long { display: none; } .court { display: inline; } }
-@media screen and (max-width: 46em) {
-  .barre { justify-content: center; padding: .35rem .4rem; }
-  .barre .marque { display: none; }
-  .barre ul a { padding: .3rem .6rem; }
+/* ---------- Couleurs : un jeu de variables par thème (menu de la barre, liste dans _config.yml) ---------- */
+:root, [data-theme="bleu"] {
+  --barre: #1d3f72; --barre-texte: #fff; --actif-fond: #fff; --actif-texte: #1d3f72; --meta: #1d3f72;
+  --titres: #1d3f72; --lien: #1f5fae; --accent: #1d3f72; --accent-clair: #eef3fa;
+  --fond: #fff; --texte: #3a4248; --discret: #6b7780; --bordure: #e2e7ee;
+  --entete: #e9eff7; --zebre: #f7f9fc; --code-fond: #f1f4f8; --code-texte: #3d5566;
+}
+[data-theme="ardoise"] {
+  --barre: #334155; --actif-texte: #334155; --meta: #334155;
+  --titres: #334155; --lien: #2557a7; --accent: #475569; --accent-clair: #f1f5f9;
+  --entete: #edf0f4; --zebre: #f8fafc;
+}
+[data-theme="indigo"] {
+  --barre: #3730a3; --actif-texte: #3730a3; --meta: #3730a3;
+  --titres: #3730a3; --lien: #4338ca; --accent: #4f46e5; --accent-clair: #eef0fe;
+  --entete: #eceefd; --zebre: #f8f8ff;
+}
+[data-theme="sapin"] {
+  --barre: #1f5e4a; --actif-texte: #1f5e4a; --meta: #1f5e4a;
+  --titres: #1f5e4a; --lien: #17698a; --accent: #1f5e4a; --accent-clair: #edf6f1;
+  --entete: #e7f1ec; --zebre: #f6faf8;
+}
+[data-theme="cayman"] {
+  --barre: linear-gradient(120deg, #155799, #159957); --actif-texte: #155799; --meta: #155799;
+  --titres: #159957; --lien: #1e6bb8; --accent: #159957; --accent-clair: #f1f8f4;
+  --entete: #eef3f7; --zebre: #f8fafb;
+}
+[data-theme="sombre"] {
+  color-scheme: dark;
+  --barre: #1b2433; --barre-texte: #e6ebf2; --actif-fond: #8ab4f8; --actif-texte: #0f141b; --meta: #1b2433;
+  --titres: #9cc2ff; --lien: #8ab4f8; --accent: #8ab4f8; --accent-clair: #1a2330;
+  --fond: #12161c; --texte: #d4dae2; --discret: #98a3b0; --bordure: #2b3443;
+  --entete: #1c2532; --zebre: #161c24; --code-fond: #1e2734; --code-texte: #c9d4e0;
 }
 
-/* Colonne de texte : moins de marges sur les côtés, texte plus foncé. */
-body { color: #3f474b; }
+body { background: var(--fond); color: var(--texte); }
+a { color: var(--lien); }
+.main-content h1, .main-content h2, .main-content h3, .main-content h4, .main-content h5, .main-content h6 { color: var(--titres); }
+.main-content hr, .site-footer { border-color: var(--bordure); }
+.main-content hr { background-color: var(--bordure); }
+
+/* ---------- Barre du haut : nom du dossier, pages, GitHub et couleurs, sur une ligne, fixée en haut ---------- */
+html { scroll-padding-top: 3.5rem; }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+.barre { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: .5rem 1rem;
+         padding: .4rem 1.25rem; background: var(--barre); color: var(--barre-texte);
+         box-shadow: 0 1px 4px rgba(0,0,0,.25); }
+.barre .marque { margin-right: auto; color: var(--barre-texte); font-weight: 700; white-space: nowrap; text-decoration: none; }
+.barre .marque:hover { text-decoration: none; opacity: .9; }
+.barre ul { display: flex; gap: .25rem; margin: 0; padding: 0; list-style: none; }
+.barre ul a, .barre .outil { display: flex; align-items: center; gap: .35rem; padding: .3rem .7rem; border-radius: .3rem;
+              font-size: .95rem; white-space: nowrap; color: var(--barre-texte); opacity: .92; text-decoration: none; cursor: pointer; }
+.barre ul a:hover, .barre .outil:hover { background: rgba(255,255,255,.18); opacity: 1; text-decoration: none; }
+.barre ul a.actif { background: var(--actif-fond); color: var(--actif-texte); font-weight: 700; opacity: 1; }
+.barre .outils { display: flex; align-items: center; gap: .15rem; padding-left: .6rem; border-left: 1px solid rgba(255,255,255,.3); }
+.barre .outil { padding: .3rem .5rem; }
+.court { display: none; }
+.lecteur { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* Menu des couleurs. */
+.couleurs { position: relative; }
+.couleurs summary { list-style: none; }
+.couleurs summary::-webkit-details-marker { display: none; }
+.couleurs[open] summary { background: rgba(255,255,255,.18); }
+.couleurs-liste { position: absolute; right: 0; top: calc(100% + .5rem); min-width: 12rem; padding: .3rem;
+                  background: var(--fond); color: var(--texte); border: 1px solid var(--bordure); border-radius: .45rem;
+                  box-shadow: 0 8px 24px rgba(0,0,0,.25); }
+.couleurs-liste button { display: flex; align-items: center; gap: .6rem; width: 100%; padding: .45rem .6rem;
+                         border: 0; border-radius: .3rem; background: none; color: inherit; font: inherit; font-size: .92rem;
+                         text-align: left; cursor: pointer; }
+.couleurs-liste button:hover { background: var(--entete); }
+.couleurs-liste button[aria-pressed="true"] { font-weight: 700; }
+.couleurs-liste button[aria-pressed="true"]::after { content: "✓"; margin-left: auto; color: var(--lien); }
+.pastille { flex: none; width: .95rem; height: .95rem; border-radius: 50%; border: 1px solid rgba(0,0,0,.2); }
+[data-couleur="bleu"] .pastille { background: #1d3f72; }
+[data-couleur="ardoise"] .pastille { background: #334155; }
+[data-couleur="indigo"] .pastille { background: #3730a3; }
+[data-couleur="sapin"] .pastille { background: #1f5e4a; }
+[data-couleur="cayman"] .pastille { background: linear-gradient(120deg, #155799, #159957); }
+[data-couleur="sombre"] .pastille { background: #12161c; border-color: #8ab4f8; }
+
+@media screen and (max-width: 64em) { .long { display: none; } .court { display: inline; } }
+@media screen and (max-width: 46em) {
+  .barre { justify-content: center; gap: .3rem; padding: .35rem .4rem; }
+  .barre .marque { display: none; }
+  .barre ul { gap: .1rem; }
+  .barre ul a { padding: .3rem .55rem; }
+  .barre .outils { padding-left: .3rem; }
+  .barre .outil { padding: .3rem .4rem; }
+}
+@media screen and (max-width: 24em) {
+  .barre ul a { padding: .3rem .4rem; font-size: .9rem; }
+}
+
+/* ---------- Colonne de texte : peu de marges sur les côtés ---------- */
 .main-content { margin: 0 auto; }
 @media screen and (min-width: 64em) { .main-content { max-width: 62rem; padding: 1.5rem 2rem 2rem; font-size: 1.05rem; } }
 @media screen and (min-width: 42em) and (max-width: 64em) { .main-content { padding: 1.5rem 1.75rem 2rem; font-size: 1.05rem; } }
 @media screen and (max-width: 42em) { .main-content { padding: 1rem .9rem 1.5rem; } }
 
-/* Titres : le titre de la page est le seul grand titre. */
+/* Sommaire sur le côté (écrans larges, pages d'au moins trois parties) ; il remplace alors le sommaire écrit. */
+.sommaire-cote { display: none; }
+@media screen and (min-width: 75em) {
+  .page.avec-sommaire { display: grid; grid-template-columns: 15rem minmax(0, 60rem); gap: 0 2.5rem;
+                        justify-content: center; padding: 0 1.5rem; }
+  .page.avec-sommaire .main-content { max-width: none; margin: 0; padding-left: 0; padding-right: 0; }
+  .page.avec-sommaire .sommaire-texte { display: none; }
+  .avec-sommaire .sommaire-cote { display: block; position: sticky; top: 2.9rem; align-self: start;
+                                  max-height: calc(100vh - 3rem); overflow-y: auto; padding: 1.7rem .5rem 1.5rem 0;
+                                  font-size: .87rem; line-height: 1.35; }
+}
+.sommaire-titre { margin: 0 0 .6rem; font-size: .78rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--discret); }
+.sommaire-cote ol { margin: 0; padding: 0; list-style: none; }
+.sommaire-cote > ol { border-left: 2px solid var(--bordure); }
+.sommaire-cote a { display: block; margin-left: -2px; padding: .28rem .6rem .28rem .8rem; border-left: 2px solid transparent;
+                   color: var(--texte); text-decoration: none; }
+.sommaire-cote a:hover { color: var(--lien); text-decoration: none; }
+.sommaire-cote a.actif { border-left-color: var(--accent); color: var(--titres); font-weight: 700; }
+.sommaire-cote ol ol { display: none; }
+.sommaire-cote li.ouvert > ol { display: block; }
+.sommaire-cote ol ol a { padding-left: 1.6rem; font-size: .95em; color: var(--discret); }
+
+/* Bouton « haut de page ». */
+.haut { position: fixed; right: 1rem; bottom: 1rem; z-index: 9; display: flex; align-items: center; justify-content: center;
+        width: 2.7rem; height: 2.7rem; border-radius: 50%; background: var(--barre); color: var(--barre-texte);
+        font-size: 1.35rem; font-weight: 700; text-decoration: none; box-shadow: 0 2px 8px rgba(0,0,0,.3);
+        opacity: 0; pointer-events: none; transition: opacity .2s; }
+.haut.visible { opacity: .92; pointer-events: auto; }
+.haut:hover { opacity: 1; text-decoration: none; color: var(--barre-texte); }
+
+/* ---------- Titres : le titre de la page est le seul grand titre ---------- */
 .main-content h1 { margin-top: .5rem; font-size: 2rem; font-weight: 700; line-height: 1.25; }
 .main-content h2 { margin-top: 2rem; }
 @media screen and (max-width: 42em) {
@@ -36,22 +139,24 @@ body { color: #3f474b; }
   .main-content h3 { font-size: 1.1rem; }
 }
 
-/* Tableaux : plus compacts, lus de haut en bas, lignes alternées. */
+/* ---------- Tableaux : plus compacts, lus de haut en bas, lignes alternées ---------- */
 .main-content table { font-size: .92em; }
-.main-content table th, .main-content table td { padding: .45rem .7rem; vertical-align: top; }
-.main-content table th { background-color: #eef3f7; text-align: left; }
-.main-content table tr:nth-child(even) td { background-color: #f8fafb; }
+.main-content table th, .main-content table td { padding: .45rem .7rem; vertical-align: top; border-color: var(--bordure); }
+.main-content table th { background-color: var(--entete); text-align: left; }
+.main-content table tr:nth-child(even) td { background-color: var(--zebre); }
 @media screen and (max-width: 42em) {
   .main-content table { font-size: .84em; }
   .main-content table th, .main-content table td { padding: .35rem .45rem; }
 }
 
-/* Encadré (avertissement sur l'IA). */
-.main-content blockquote { margin: 1rem 0; padding: .7rem 1rem; border-left: .3rem solid #159957; border-radius: 0 .3rem .3rem 0;
-                           background-color: #f1f8f4; color: #3f474b; }
+/* ---------- Encadré (avertissement sur l'IA) ---------- */
+.main-content blockquote { margin: 1rem 0; padding: .7rem 1rem; border-left: .3rem solid var(--accent); border-radius: 0 .3rem .3rem 0;
+                           background-color: var(--accent-clair); color: var(--texte); }
 
-/* Chemins de fichiers : plus discrets, coupés proprement. */
-.main-content code { font-size: .8em; overflow-wrap: anywhere; }
+/* ---------- Code et chemins de fichiers : discrets, coupés proprement ---------- */
+.main-content code { font-size: .8em; overflow-wrap: anywhere; background-color: var(--code-fond); color: var(--code-texte); }
+.main-content pre { background-color: var(--code-fond); border-color: var(--bordure); color: var(--code-texte); }
 
-/* Pied de page. */
+/* ---------- Pied de page ---------- */
 .site-footer { font-size: .9rem; }
+.site-footer-owner { color: var(--discret); }

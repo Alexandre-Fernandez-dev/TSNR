@@ -24,3 +24,20 @@ navigation:
   - titre: Notes de lecture
     court: Notes
     url: /2_Recherches/Notes_de_lecture.html
+# Couleurs du site : menu ◐ de la barre (perso.css). « defaut » est la couleur d'un premier visiteur ;
+# le choix d'un visiteur est ensuite gardé par son navigateur.
+couleurs:
+  defaut: bleu
+  liste:
+    - id: bleu
+      nom: Bleu encre
+    - id: ardoise
+      nom: Ardoise
+    - id: indigo
+      nom: Indigo
+    - id: sapin
+      nom: Vert sapin
+    - id: cayman
+      nom: Dégradé (ancien)
+    - id: sombre
+      nom: Sombre
