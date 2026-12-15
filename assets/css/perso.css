@@ -1,16 +1,19 @@
 /* Retouches du thème Cayman pour le site du TSNR (chargé après style.css par _layouts/default.html). */
 
-/* ---------- Couleurs : un jeu de variables par thème (menu de la barre, liste dans _config.yml) ---------- */
-:root, [data-theme="bleu"] {
+/* ---------- Couleurs : un jeu de variables par thème (bouton ◐ de la barre, liste couleurs de _config.yml) ---------- */
+:root, [data-theme="ardoise"] {
+  --barre: #334155; --barre-texte: #fff; --actif-fond: #fff; --actif-texte: #334155; --meta: #334155;
+  --titres: #334155; --lien: #2557a7; --accent: #475569; --accent-clair: #f1f5f9;
+  --fond: #fff; --texte: #3a4248; --discret: #6b7780; --bordure: #e2e7ee;
+  --entete: #edf0f4; --zebre: #f8fafc; --code-fond: #f1f4f8; --code-texte: #3d5566;
+}
+/* Autres couleurs claires, prêtes mais désactivées. Pour en utiliser une, la sortir du commentaire
+   et mettre son nom dans « clair » (ou « defaut ») de la liste couleurs de _config.yml.
+[data-theme="bleu"] {
   --barre: #1d3f72; --barre-texte: #fff; --actif-fond: #fff; --actif-texte: #1d3f72; --meta: #1d3f72;
   --titres: #1d3f72; --lien: #1f5fae; --accent: #1d3f72; --accent-clair: #eef3fa;
   --fond: #fff; --texte: #3a4248; --discret: #6b7780; --bordure: #e2e7ee;
   --entete: #e9eff7; --zebre: #f7f9fc; --code-fond: #f1f4f8; --code-texte: #3d5566;
-}
-[data-theme="ardoise"] {
-  --barre: #334155; --actif-texte: #334155; --meta: #334155;
-  --titres: #334155; --lien: #2557a7; --accent: #475569; --accent-clair: #f1f5f9;
-  --entete: #edf0f4; --zebre: #f8fafc;
 }
 [data-theme="indigo"] {
   --barre: #3730a3; --actif-texte: #3730a3; --meta: #3730a3;
@@ -27,6 +30,7 @@
   --titres: #159957; --lien: #1e6bb8; --accent: #159957; --accent-clair: #f1f8f4;
   --entete: #eef3f7; --zebre: #f8fafb;
 }
+*/
 [data-theme="sombre"] {
   color-scheme: dark;
   --barre: #1b2433; --barre-texte: #e6ebf2; --actif-fond: #8ab4f8; --actif-texte: #0f141b; --meta: #1b2433;
@@ -56,30 +60,9 @@ html { scroll-padding-top: 3.5rem; }
 .barre ul a.actif { background: var(--actif-fond); color: var(--actif-texte); font-weight: 700; opacity: 1; }
 .barre .outils { display: flex; align-items: center; gap: .15rem; padding-left: .6rem; border-left: 1px solid rgba(255,255,255,.3); }
 .barre .outil { padding: .3rem .5rem; }
+.barre button.outil { border: 0; background: none; font: inherit; line-height: 1.5; }
 .court { display: none; }
 .lecteur { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-
-/* Menu des couleurs. */
-.couleurs { position: relative; }
-.couleurs summary { list-style: none; }
-.couleurs summary::-webkit-details-marker { display: none; }
-.couleurs[open] summary { background: rgba(255,255,255,.18); }
-.couleurs-liste { position: absolute; right: 0; top: calc(100% + .5rem); min-width: 12rem; padding: .3rem;
-                  background: var(--fond); color: var(--texte); border: 1px solid var(--bordure); border-radius: .45rem;
-                  box-shadow: 0 8px 24px rgba(0,0,0,.25); }
-.couleurs-liste button { display: flex; align-items: center; gap: .6rem; width: 100%; padding: .45rem .6rem;
-                         border: 0; border-radius: .3rem; background: none; color: inherit; font: inherit; font-size: .92rem;
-                         text-align: left; cursor: pointer; }
-.couleurs-liste button:hover { background: var(--entete); }
-.couleurs-liste button[aria-pressed="true"] { font-weight: 700; }
-.couleurs-liste button[aria-pressed="true"]::after { content: "✓"; margin-left: auto; color: var(--lien); }
-.pastille { flex: none; width: .95rem; height: .95rem; border-radius: 50%; border: 1px solid rgba(0,0,0,.2); }
-[data-couleur="bleu"] .pastille { background: #1d3f72; }
-[data-couleur="ardoise"] .pastille { background: #334155; }
-[data-couleur="indigo"] .pastille { background: #3730a3; }
-[data-couleur="sapin"] .pastille { background: #1f5e4a; }
-[data-couleur="cayman"] .pastille { background: linear-gradient(120deg, #155799, #159957); }
-[data-couleur="sombre"] .pastille { background: #12161c; border-color: #8ab4f8; }
 
 @media screen and (max-width: 64em) { .long { display: none; } .court { display: inline; } }
 @media screen and (max-width: 46em) {

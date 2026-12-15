@@ -204,6 +204,5 @@ Le calendrier complet (avec PIX EDU) et trois dates à vérifier : [Cadrage et c
 - [Résumé du cours du 01/12](1_Cadrage/Cours_differenciation_01-12_resume.md) : le cours de l'INSPÉ sur la différenciation et le plan de travail.
 - [Notes de lecture](2_Recherches/Notes_de_lecture.md) : une note par texte, avec les pages et les citations, puis la bibliographie.
 - [Notes rapides sur les échéances](1_Cadrage/Notes_echeances.md).
-- [Le script d'annotation](https://github.com/Alexandre-Fernandez-dev/TSNR/tree/main/2_Recherches/Annotation) (sur GitHub) : il surligne et commente les articles en PDF.
 
 Les articles en PDF, leurs versions annotées et les documents de l'INSPÉ ne sont pas publiés ici (droits des auteurs, documents internes). Les PDF annotés sont sur le Drive du groupe : lien dans le groupe WhatsApp.

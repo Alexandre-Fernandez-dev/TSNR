@@ -4,7 +4,7 @@
 
 Sujet (décision du 15/12/2026) : la différenciation pédagogique, au sens « mêmes apprentissages, chemins différents », dans un TD en îlots ; l'entraide est l'un des chemins. Synthèse : [page d'accueil](../README.md).
 
-**Lectures annotées** (surlignages en couleur et notes dans la marge) : Bolon, Buchs, Feyfant et Baudrit. Elles sont partagées au groupe sur le Drive (lien dans le groupe WhatsApp), pas ici, à cause des droits des auteurs ; les liens d'accès aux articles sont dans la [bibliographie](#bibliographie--sources-repérées-1512). Elles sont produites par le [script d'annotation](https://github.com/Alexandre-Fernandez-dev/TSNR/tree/main/2_Recherches/Annotation) ; chaque texte a son fichier `passages_<nom>.py` (passages retenus et notes).
+**Lectures annotées** (surlignages en couleur et notes dans la marge) : Bolon, Buchs, Feyfant et Baudrit. Elles sont partagées au groupe sur le Drive (lien dans le groupe WhatsApp), pas ici, à cause des droits des auteurs ; les liens d'accès aux articles sont dans la [bibliographie](#bibliographie--sources-repérées-1512).
 
 ## Sommaire
 
@@ -22,7 +22,7 @@ Sujet (décision du 15/12/2026) : la différenciation pédagogique, au sens « m
 ## Bolon (2002) — « Pédagogie différenciée en mathématiques : mission impossible ou défi ? »
 
 **Référence** : Bolon, J. (2002). Pédagogie différenciée en mathématiques : mission impossible ou défi ? *Grand N*, n°69, p. 63-82. IREM de Grenoble.
-Fichier : `Textes/Bolon_2002_GrandN69_pedagogie_differenciee.pdf`. Version annotée : `Lectures_annotees/Bolon_2002_GrandN69_pedagogie_differenciee_Annote.pdf` (passages : `Annotation/passages_bolon.py`).
+Fichier : `Textes/Bolon_2002_GrandN69_pedagogie_differenciee.pdf`. Version annotée : `Lectures_annotees/Bolon_2002_GrandN69_pedagogie_differenciee_Annote.pdf`.
 
 ### Nature du texte et limites
 
@@ -164,7 +164,7 @@ Version annotée : `Lectures_annotees/Feyfant_2016_IFE113_differenciation_en_cla
 
 ## Baudrit (2005) — Apprentissage coopératif et entraide à l'école
 
-Version annotée : `Lectures_annotees/Baudrit_2005_RFP153_apprentissage_cooperatif_entraide_Annote.pdf` (45 passages ; `Annotation/passages_baudrit.py`). Les pages citées sont celles de la revue.
+Version annotée : `Lectures_annotees/Baudrit_2005_RFP153_apprentissage_cooperatif_entraide_Annote.pdf` (45 passages surlignés). Les pages citées sont celles de la revue.
 
 **Nature du texte.** Note de synthèse de la *Revue française de pédagogie* : une revue de recherches, surtout américaines et australiennes, de la maternelle au collège. Plusieurs études portent sur les mathématiques (Webb et Farivar ; Gillies ; Fuchs et al.). Aucune ne porte sur le lycée, et les plus récentes datent de 2003.
 
