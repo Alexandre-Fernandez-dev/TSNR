@@ -14,9 +14,7 @@ Décision du 15/12 : **pas de fusion avec PIX EDU**, qui fera l'objet d'un sujet
   Les deux sont compatibles, mais la problématique doit dire lequel est étudié.
 - **Objectif de la différenciation** : arriver aux mêmes apprentissages par des chemins différents (même idée que la définition d'Éduscol).
 
-**Pour le thème, côté 2nde** (d'après la progression de 2nde d'Alexandre) : les fiches calcul se font en demi-groupe, le lundi, ce qui peut servir de « TD ». Celles de février et mars portent sur le calcul littéral :
-- 01/02 : problèmes de modélisation (équations, inéquations) ;
-- 22/02 et 01/03 : équations produit nul et quotient.
+**Pour le thème, côté 2nde** (d'après la progression de 2nde d'Alexandre) : les fiches calcul se font en demi-groupe, le lundi, ce qui peut servir de « TD ».
 
 Une expérimentation fin février laisse le temps d'analyser avant l'oral du 30/03. À croiser avec les classes des autres membres du groupe (voir le [README](../README.md#2-le-thème-mathématique-commun)).
 
@@ -58,8 +56,7 @@ Une question pour trancher dans le groupe : **que veut-on pouvoir affirmer le 30
 
 ### Pour illustrer (à reprendre avec les pistes)
 
-- **Thème commun possible : les équations.** En 2nde, résoudre une équation du premier degré fait partie des automatismes, et l'équation produit nul est au programme. Au collège, tout dépend des classes de la professeure (à lui demander) : l'équation produit nul n'est vue qu'en 3e ; les équations du premier degré sont travaillées en 4e et en 3e (à vérifier dans les repères annuels du cycle 4).
-- **Plan de travail** : un même exercice de départ, deux ou trois chemins de même longueur (conseil du cours du 01/12), qui diffèrent par les valeurs (coefficients entiers ou fractionnaires, inconnue d'un seul côté ou des deux) et par les aides graduées. L'entraide se fait dans l'îlot. Un **même exercice final, fait seul**, vérifie les « mêmes apprentissages ». Bolon (p. 70) le dit ainsi : ce qui est visé n'est pas « la réussite à tel problème », mais « la réussite à tous les problèmes de ce type […] avec des procédures de plus en plus expertes ».
+- **Plan de travail** : un même exercice de départ, deux ou trois chemins de même longueur (conseil du cours du 01/12), qui diffèrent par les valeurs numériques (plus ou moins simples) et par les aides graduées. L'entraide se fait dans l'îlot. Un **même exercice final, fait seul**, vérifie les « mêmes apprentissages ». Bolon (p. 70) le dit ainsi : ce qui est visé n'est pas « la réussite à tel problème », mais « la réussite à tous les problèmes de ce type […] avec des procédures de plus en plus expertes ».
 - **Sous-question possible** : qui choisit le chemin, l'élève (autonomie, sentiment d'efficacité) ou le professeur (d'après un diagnostic) ?
 
 ## Ce qu'on attend du TSNR

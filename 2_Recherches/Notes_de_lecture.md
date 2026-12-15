@@ -2,7 +2,7 @@
 
 Sujet (décision du 15/12/2026) : la différenciation pédagogique, au sens « mêmes apprentissages, chemins différents », dans un TD en îlots ; l'entraide est l'un des chemins. Synthèse : [README](../README.md).
 
-**Lectures annotées** (surlignages en couleur et notes dans la marge) : `Lectures_annotees/<texte>_Annote.pdf` ; les originaux sont dans `Textes/`. Ces PDF ne sont pas publiés dans le dépôt (droits des auteurs) : les liens d'accès sont dans la bibliographie, plus bas. Elles sont produites par `Annotation/annoter.py` ; les passages retenus et les notes de chaque texte sont dans `Annotation/passages_<nom>.py`. Textes annotés : Bolon (2002), Buchs (2017), Feyfant (2016).
+**Lectures annotées** (surlignages en couleur et notes dans la marge) : `Lectures_annotees/<texte>_Annote.pdf` ; les originaux sont dans `Textes/`. Ces PDF ne sont pas publiés dans le dépôt (droits des auteurs) : les liens d'accès sont dans la bibliographie, plus bas. Elles sont produites par `Annotation/annoter.py` ; les passages retenus et les notes de chaque texte sont dans `Annotation/passages_<nom>.py`. Textes annotés : Bolon (2002), Buchs (2017), Feyfant (2016), Baudrit (2005).
 
 ---
 
@@ -148,7 +148,7 @@ Recherche en ligne à partir de la bibliographie de Bolon, du diaporama de Nice 
 | **Buchs, C. (2017)**. Travail coopératif entre et avec les élèves : comment organiser l'apprentissage des élèves par petits groupes ? Note pour la conférence de consensus du Cnesco (10 p.) | Composition et structuration des îlots ; une étude en mathématiques (voir ci-dessous) | Dans `Textes/Buchs_2017_Cnesco_travail_cooperatif.pdf` ; [cnesco.fr](https://www.cnesco.fr/wp-content/uploads/2017/03/170313_13_Buchs.pdf) |
 | **Feyfant, A. (2016)**. La différenciation pédagogique en classe. *Dossier de veille de l'IFÉ*, n°113. ENS de Lyon (32 p.) | Revue de littérature : groupes de niveau, îlots, plan de travail, mathématiques (voir ci-dessous) | Dans `Textes/Feyfant_2016_IFE113_differenciation_en_classe.pdf` ; [ENS de Lyon](https://veille-et-analyses.ens-lyon.fr/DA-Veille/113-novembre-2016.pdf) ; [HAL](https://hal.science/hal-05474296/) |
 | **Bautier, É. et Goigoux, R. (2004)**. Difficultés d'apprentissage, processus de secondarisation et pratiques enseignantes : une hypothèse relationnelle. *Revue française de pédagogie*, n°148, p. 89-100 | Sous-ajustement (tâches trop ouvertes) et surajustement (tâches simplifiées, morcelées) : grille pour concevoir les chemins | Dans `Textes/Bautier_Goigoux_2004_RFP148_secondarisation.pdf` (copie trouvée en ligne) ; [Persée](https://www.persee.fr/doc/rfp_0556-7807_2004_num_148_1_3252) |
-| **Baudrit, A. (2005)**. Apprentissage coopératif et entraide à l'école. *Revue française de pédagogie*, n°153, p. 121-149 | Note de synthèse sur l'apprentissage coopératif (origines, groupes hétérogènes) : la référence pour l'entraide | Dans `Textes/Baudrit_2005_RFP153_apprentissage_cooperatif_entraide.pdf` ; [Persée](https://www.persee.fr/doc/rfp_0556-7807_2005_num_153_1_3400) |
+| **Baudrit, A. (2005)**. Apprentissage coopératif et entraide à l'école. *Revue française de pédagogie*, n°153, p. 121-149 | Note de synthèse sur l'apprentissage coopératif (origines, groupes hétérogènes) : la référence pour l'entraide | **Lu et annoté (voir plus bas).** Dans `Textes/Baudrit_2005_RFP153_apprentissage_cooperatif_entraide.pdf` ; [Persée](https://www.persee.fr/doc/rfp_0556-7807_2005_num_153_1_3400) |
 
 ### Priorité 2 : pour approfondir
 
@@ -226,3 +226,40 @@ Version annotée : `Lectures_annotees/Feyfant_2016_IFE113_differenciation_en_cla
 - **Trois options selon Galand (2009), p. 25** : ajuster l'enseignement collectif ; transformer les pratiques (tutorat, apprentissage coopératif) ; centrer l'enseignement sur les différences individuelles. Notre dispositif relève surtout de la deuxième.
 - **Chiffres de contexte** : TALIS 2013, 22 % des enseignants de collège français différencient selon le niveau, contre 44 % en moyenne (p. 5). Forget et Lehraus (2015), au primaire : 80 % différencient pendant l'enseignement d'une notion, 15 % après, 5 % avant (p. 16 ; c'est la source du chiffre du diaporama de Nice).
 - **Coût** : la différenciation est « chronophage » et demande « anticipation et investissement » (p. 19). La collaboration entre enseignants la facilite, ce qui rejoint le travail à trois du TSNR.
+
+### Baudrit (2005) : les points utiles (pages de la revue)
+
+Version annotée : `Lectures_annotees/Baudrit_2005_RFP153_apprentissage_cooperatif_entraide_Annote.pdf` (45 passages ; `Annotation/passages_baudrit.py`).
+
+**Nature du texte.** Note de synthèse de la *Revue française de pédagogie* : une revue de recherches, surtout américaines et australiennes, de la maternelle au collège. Plusieurs études portent sur les mathématiques (Webb et Farivar ; Gillies ; Fuchs et al.). Aucune ne porte sur le lycée, et les plus récentes datent de 2003.
+
+**La thèse**
+- Au départ, la coopération incite à l'entraide, mais c'est une « hypothèse nécessaire mais non suffisante » (p. 123) : l'entraide n'apparaît pas toute seule.
+- En conclusion, l'auteur pense que l'interdépendance « fonctionnelle » (rôles qui tournent, coordination étroite) la rend plus sûre, contrairement à l'interdépendance « mécanique » (on se partage le travail et on additionne, p. 143-144). Il reste prudent : « Un trop-plein d'interactions peut toujours masquer quelques carences en matière d'assistance réciproque » (p. 144).
+
+**« Il y a aide et aide » (p. 122) : le point central pour nous**
+- Aide **élaborée** (explications, précisions) ou **non élaborée** (donner la réponse) : en mathématiques, seule la première a des effets positifs (Webb et Farivar, 1994, cités p. 122-123). Pour les élèves faibles, une aide qui donne la réponse « n'a pratiquement pas d'effets » (p. 132).
+- **Effet-tuteur** : expliquer oblige l'aidant à réorganiser ses connaissances (p. 126). Même idée chez Buchs (p. 2) et Bolon (p. 66).
+- **Formes d'aide** : expliquer, pointer l'erreur, donner une information (p. 123) ; aide « substitutive », où l'aidant fait à la place, et aide « régressive », où il en fait de moins en moins (p. 125) ; aide « exécutive », qui donne directement la solution (p. 142). En mathématiques, l'aidant indique souvent la procédure sans l'expliquer (p. 127).
+- **La demande d'aide compte autant que l'aide** : « Pour optimiser les chances de recevoir une aide élaborée, un élève dérouté doit exprimer un besoin d'aide qui fait clairement état de sa difficulté ou de son incompréhension ou de son manque de compréhension » (Webb, Farivar et Mastergeorge, 2002, cités p. 127). Chez des collégiens de 12-13 ans, en mathématiques, certains ne demandent pas, d'autres demandent la réponse, renoncent ou copient ; « seul un petit nombre » insiste jusqu'à obtenir une explication (p. 127).
+
+**Préparer les élèves à l'entraide**
+- Des groupes préparés (consignes, écoute, partage des tâches) s'entraident plus et progressent davantage (p. 128-130). Même conclusion que Buchs (p. 3).
+- **Contenu d'une préparation** (Webb et Farivar, 1994, p. 132). Pour demander : choisir à qui, poser une question claire, insister. Pour aider : « fournir des explications et non les solutions aux problèmes », répondre précisément. Les élèves remplissent ensuite une fiche sur l'aide donnée et reçue (p. 132) : c'est notre fiche de suivi.
+- **Mais en mathématiques, le résultat est mitigé.** Au collège (Gillies, 2003), préparer les groupes n'a pas amélioré les acquis en mathématiques, contrairement aux sciences et à l'anglais (p. 130). La raison : des tâches fermées, où un résultat est attendu, laissent peu de place aux échanges (p. 131). Le bilan de l'auteur : avec des « exercices mathématiques classiques », « la quête systématique d'un résultat » fait que les élèves s'occupent moins des difficultés des autres (p. 142). « Il y a mathématiques et mathématiques » (p. 136) : avec des tâches plus ouvertes, mieux les élèves sont préparés, plus les élèves faibles profitent de l'aide (p. 142).
+
+**L'élève en difficulté dans l'îlot hétérogène**
+- Ce sont surtout les élèves faibles qui profitent de l'aide des pairs (p. 135).
+- Mais ils deviennent vite « suiveurs » : ils reçoivent de l'aide sans pouvoir en donner. L'hétérogénéité « peut être à l'origine de déséquilibres importants » (p. 137). Ils participent davantage en binôme qu'en groupe de quatre (p. 136-137). Les bons élèves préfèrent les élèves moyens comme partenaires (p. 137). Des groupes moins hétérogènes rendent les échanges plus équilibrés (p. 138), ce qui rejoint l'hétérogénéité restreinte de Buchs (p. 5).
+- Paradoxe : peu actifs, ils progressent quand même, par « observation active » (Winnykamen, 1990, citée p. 143).
+- **Travailler entre amis** a des avantages (entraide, accord plus facile) et des risques : éviter le désaccord, faire à la place de l'autre (« substitution de pensée »), dépendance. Il n'y a pas de partenaire idéal (p. 138-141).
+
+**Conséquences pour le TSNR**
+1. **Grille d'observation** (Q2, H2), avec des catégories tirées du texte. Côté aide : donne la réponse ; montre comment faire ; explique ; pointe l'erreur. Côté demande : ne demande pas ; demande la réponse ; demande claire ; copie.
+2. **Préparer l'entraide** en début de séance, avec quelques règles affichées : « pour demander, dis ce que tu ne comprends pas » ; « pour aider, explique, ne donne pas la réponse, ne fais pas à la place ».
+3. **Au moins une tâche ouverte** dans le plan de travail, qui demande d'expliquer ou de comparer deux méthodes, et pas seulement de trouver un résultat (p. 131 et 142).
+4. **Composition** : une hétérogénéité restreinte, ou des binômes dans l'îlot ; un rôle pour l'élève fragile (vérifier, lire la consigne), avec des rôles qui tournent (Fuchs et al., 2000, p. 136).
+5. **L'exercice final fait seul** répond au risque de dépendance (p. 141 et 144).
+6. **Limites à dire** : pas d'étude au lycée, des recherches anciennes et surtout anglo-saxonnes, des résultats parfois contraires d'une étude à l'autre (en lecture, l'aide élaborée gêne les plus jeunes, p. 134-135).
+
+**Sources à remonter** : Webb, N. M., Farivar, S. et Mastergeorge, A. M. (2002). Productive helping in cooperative groups. *Theory into Practice*, 41(1), 13-20 (article court et pratique). Webb, N. M. et Farivar, S. (1994). Promoting helping behavior in cooperative small groups in middle school mathematics. *American Educational Research Journal*, 31, 369-395. Gillies, R. (2003). *Journal of Educational Psychology*, 95(1), 137-147. En français : Marchive, A. (1997). L'interaction de tutelle entre pairs : approche psychologique et usage didactique. *Psychologie & éducation*, 30, 29-42.

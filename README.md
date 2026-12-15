@@ -35,9 +35,18 @@ Dossier de travail d'Alexandre pour le TSNR (Travail Scientifique de Nature Réf
 
 Un thème commun au collège et au lycée est **exigé**. On différencie à partir d'un contenu, pas avec un dispositif seul (Bolon, p. 70 et 74).
 
-- **Piste : les équations du premier degré.** En 2nde, c'est un automatisme du programme. Au collège, elles se travaillent en 4e et en 3e (à vérifier dans les repères annuels du cycle 4).
-- **Côté 2nde** : les fiches calcul se font en demi-groupe, le lundi. Celle du **01/02** porte sur la modélisation (équations, inéquations) : une expérimentation ce jour-là laisse des premiers résultats pour le point d'étape du 16/02. Celles du 22/02 et du 01/03 portent sur l'équation produit nul, vue seulement en 3e au collège.
-- **À demander** : les classes de la professeure de collège (et celles de l'autre collègue de lycée). Sans 4e ni 3e, il faut chercher un autre thème, par exemple le calcul littéral.
+**Il sera choisi ensemble**, d'après les classes et les progressions de chacun. Pour aider au choix, ce que la 4e et la 2nde ont en commun :
+
+| | En 4e | En 2nde |
+|---|---|---|
+| Nombres | Fractions (quatre opérations), puissances, racine carrée | Fractions, puissances, racines (automatismes) |
+| Calcul littéral | Développer, factoriser, réduire ; équations du premier degré | Développer, factoriser ; équations, inéquations |
+| Proportionnalité | Quatrième proportionnelle, agrandissement, réduction | Proportions, pourcentages, évolutions |
+| Géométrie | Pythagore, Thalès (triangles emboîtés), cosinus | Pythagore, Thalès, trigonométrie |
+| Translations | Translation, lien avec le parallélogramme | Vecteurs et translations |
+| Statistiques, probabilités | Médiane ; événement contraire | Médiane, quartiles ; probabilités |
+
+En 4e, ces notions sont nouvelles ; en 2nde, ce sont surtout des automatismes à entretenir. Sources : repères annuels de progression du cycle 4 (Éduscol, 2019 ; le programme de 4e de 2020 reste en vigueur en 2026-2027) et programme de 2nde (2019).
 
 ## 3. Problématique proposée
 
@@ -49,7 +58,7 @@ Un thème commun au collège et au lycée est **exigé**. On différencie à par
 Hypothèses à tester :
 
 - **H1.** Si les chemins diffèrent par les aides et les valeurs, mais pas par l'objectif, les élèves en difficulté au départ réussissent eux aussi l'exercice final.
-- **H2.** Avec une consigne explicite (« aider sans faire à la place »), l'aide entre élèves explique plus souvent qu'elle ne donne la réponse.
+- **H2.** Si les élèves sont préparés à l'entraide (demander clairement, expliquer sans donner la réponse), l'aide entre élèves explique plus souvent qu'elle ne donne la réponse. En mathématiques, seule l'aide qui explique fait progresser l'élève aidé (Webb et Farivar, cités par Baudrit, p. 132).
 - **H3.** Des chemins de même longueur évitent que les élèves en difficulté finissent moins de travail que les autres.
 
 ## 4. Le dispositif envisagé
@@ -57,7 +66,9 @@ Hypothèses à tester :
 *Proposition, à adapter au thème et aux classes.*
 
 - Les élèves travaillent en îlots sur un plan de travail.
-- Un même exercice de départ, puis deux ou trois chemins **de même longueur**. Ils diffèrent par les valeurs (coefficients entiers ou fractionnaires, inconnue d'un seul côté ou des deux) et par les aides : fiches coup de pouce graduées, aide d'un camarade, aide du professeur.
+- En début de séance, quelques **règles de l'entraide** : pour demander, dire ce qu'on ne comprend pas ; pour aider, expliquer, ne pas donner la réponse ni faire à la place (Baudrit, p. 127 et 132).
+- Un même exercice de départ, puis deux ou trois chemins **de même longueur**. Ils diffèrent par les valeurs numériques (plus ou moins simples) et par les aides : fiches coup de pouce graduées, aide d'un camarade, aide du professeur.
+- Au moins une tâche qui demande d'**expliquer ou de comparer deux méthodes**, pas seulement de trouver un résultat : avec des exercices fermés, les élèves s'occupent moins des difficultés des autres (Baudrit, p. 131 et 142).
 - Une **fiche de suivi** : pour chaque exercice, l'élève note l'aide utilisée.
 - Un **exercice final commun, fait seul**, au niveau attendu pour tous. C'est lui qui montre si l'apprentissage est fait.
 - Quelques minutes de bilan collectif en fin de séance (Buchs, p. 5).
@@ -70,7 +81,7 @@ Le cadrage demande des « critères d'analyse explicites ». Proposition de recu
 |---|---|---|
 | Avant | Un court diagnostic (3 ou 4 questions) | Composer les îlots ; avoir un point de départ |
 | Pendant | La fiche de suivi (exercices faits, aides prises) | Q2 : les chemins réels |
-| Pendant | Une grille d'observation sur un ou deux îlots : l'aide donne la réponse, montre, ou questionne | Q2 et H2 |
+| Pendant | Une grille d'observation sur un ou deux îlots. L'aide : donne la réponse, montre comment faire, explique, pointe l'erreur. La demande : absente, demande la réponse, claire (d'après Baudrit, p. 123 et 127) | Q2 et H2 |
 | Après | L'exercice final, fait seul, comparé au diagnostic ; les procédures, pas seulement le juste et le faux | Q1, H1 |
 | Après | Un questionnaire court aux élèves (aide la plus utile, sentiment de réussite) | Discussion |
 
@@ -80,7 +91,7 @@ Le cadrage demande des « critères d'analyse explicites ». Proposition de recu
 
 ## 6. Ce que disent les lectures
 
-Le détail, avec les pages et les citations : [Notes de lecture](2_Recherches/Notes_de_lecture.md). Les articles surlignés et commentés dans la marge (Bolon, Buchs, Feyfant) sont sur le Drive du groupe : lien dans le groupe WhatsApp, sans compte à créer.
+Le détail, avec les pages et les citations : [Notes de lecture](2_Recherches/Notes_de_lecture.md). Les articles surlignés et commentés dans la marge (Bolon, Buchs, Feyfant, Baudrit) sont sur le Drive du groupe : lien dans le groupe WhatsApp, sans compte à créer.
 
 ### Différencier n'est pas individualiser
 
@@ -112,8 +123,18 @@ C'est le point le plus important.
 - Formuler l'objectif en termes d'apprentissage de tous (« que chacun sache refaire seul »), pas en termes de fiche à rendre (Buchs, p. 5).
 - Préparer les élèves à aider. Consigne de Grandserre : « aller aider les autres qui le demandent et sans faire à leur place » (Feyfant, p. 17).
 - **Risque principal** : l'élève qui aide donne la réponse (Bolon, p. 72).
-- Expliquer fait aussi progresser celui qui aide (Buchs, p. 2 ; Bolon, p. 66).
+- Expliquer fait aussi progresser celui qui aide (Buchs, p. 2 ; Bolon, p. 66 ; Baudrit, p. 126).
 - Le plan de travail « n'interdit pas, bien au contraire, l'entraide » (Grandserre, cité par Feyfant, p. 23).
+
+### Il y a aide et aide
+
+D'après Baudrit (2005), une synthèse de recherches menées surtout à l'école et au collège, dont plusieurs en mathématiques.
+
+- **Aide qui explique ou aide qui donne la réponse** : en mathématiques, seule la première fait progresser. Pour les élèves faibles, une aide qui donne la réponse « n'a pratiquement pas d'effets » (p. 132).
+- **Bien demander compte autant** : il faut une demande qui dit clairement ce qu'on ne comprend pas. Au collège, peu d'élèves insistent jusqu'à obtenir une explication ; d'autres demandent la réponse ou copient (p. 127).
+- **Préparer les élèves à l'entraide** aide, sauf avec des exercices de mathématiques fermés : les élèves cherchent alors le résultat et s'occupent moins des difficultés des autres (p. 130-131 et 142).
+- **Dans un groupe très hétérogène, l'élève en difficulté devient « suiveur »** : il reçoit de l'aide sans en donner. Il participe davantage en binôme (p. 136-137).
+- « Un trop-plein d'interactions peut toujours masquer quelques carences en matière d'assistance réciproque » (p. 144) : il faut observer la nature des aides, pas leur nombre.
 
 ### Les aides et les leviers
 
@@ -131,7 +152,8 @@ C'est le point le plus important.
 - **Le thème mathématique commun** : selon les classes de chacun (partie 2).
 - **La problématique** : Q1 et Q2 conviennent-elles ? Faut-il n'en garder qu'une ?
 - **Qui choisit le chemin** : l'élève (autonomie, sentiment d'efficacité) ou le professeur, d'après le diagnostic ?
-- **La composition des îlots** : très hétérogènes, ou à hétérogénéité restreinte (Buchs) ?
+- **La composition des îlots** : très hétérogènes, à hétérogénéité restreinte (Buchs), ou des binômes dans l'îlot (Baudrit) ? Des rôles qui tournent ?
+- **Le type de tâches** : des exercices fermés seulement, ou aussi une tâche qui demande d'expliquer (Baudrit) ?
 - **Entraide ou coopération ?** Selon Cohen (1994), que cite Buchs (p. 5), une vraie tâche coopérative demande l'apport de tous. Dans un plan de travail, l'entraide est une aide, pas une coopération au sens strict : il faudra le dire.
 - **Le recueil** : la même fiche de suivi et le même exercice final dans les trois classes ?
 - **« TD »** : au lycée, en demi-groupe ? Le cours du 01/12 notait que le dispositif marche mieux en demi-groupe.
@@ -143,13 +165,14 @@ C'est le point le plus important.
 - Bolon, J. (2002). Pédagogie différenciée en mathématiques : mission impossible ou défi ? *Grand N*, 69, 63-82. IREM de Grenoble.
 - Buchs, C. (2017). *Travail coopératif entre et avec les élèves : comment organiser l'apprentissage des élèves par petits groupes ?* Note pour la conférence de consensus du Cnesco. [PDF](https://www.cnesco.fr/wp-content/uploads/2017/03/170313_13_Buchs.pdf)
 - Feyfant, A. (2016). La différenciation pédagogique en classe. *Dossier de veille de l'IFÉ*, 113. ENS de Lyon. [PDF](https://veille-et-analyses.ens-lyon.fr/DA-Veille/113-novembre-2016.pdf)
+- Baudrit, A. (2005). Apprentissage coopératif et entraide à l'école. *Revue française de pédagogie*, 153, 121-149. [Persée](https://www.persee.fr/doc/rfp_0556-7807_2005_num_153_1_3400)
 - Cnesco et Ifé (2017). *Des recommandations pour une différenciation pédagogique efficace orientée vers la réussite de tous les élèves*. Synthèse des recommandations du jury de la conférence de consensus (lu, non annoté).
 
 **À lire ensuite**
 
-- Baudrit, A. (2005). Apprentissage coopératif et entraide à l'école. *Revue française de pédagogie*, 153, 121-149. [Persée](https://www.persee.fr/doc/rfp_0556-7807_2005_num_153_1_3400)
 - Bautier, É. et Goigoux, R. (2004). Difficultés d'apprentissage, processus de secondarisation et pratiques enseignantes : une hypothèse relationnelle. *Revue française de pédagogie*, 148, 89-100. [Persée](https://www.persee.fr/doc/rfp_0556-7807_2004_num_148_1_3252)
 - Butlen, D. et Pézard, M. (1992). Situations d'aide aux élèves en difficulté et gestion de classe associée. *Grand N*, 50, 29-58.
+- Webb, N. M., Farivar, S. et Mastergeorge, A. M. (2002). Productive helping in cooperative groups. *Theory into Practice*, 41(1), 13-20. Cité par Baudrit : court et pratique.
 
 Les autres sources repérées, classées par priorité : [Notes de lecture, bibliographie](2_Recherches/Notes_de_lecture.md#bibliographie--sources-repérées-1512).
 
@@ -167,9 +190,9 @@ Le calendrier complet (avec PIX EDU) et trois dates à vérifier : [Cadrage et c
 
 ## 10. Prochaines étapes
 
-1. Connaître les classes de chacun, puis choisir le thème commun.
+1. Connaître les classes de chacun, puis choisir ensemble le thème commun.
 2. Arrêter la problématique (Q1, Q2) et le recueil, avant le point d'étape du 19/01.
-3. Lire Baudrit (2005), puis Bautier et Goigoux (2004).
+3. Lire Bautier et Goigoux (2004), puis Webb, Farivar et Mastergeorge (2002).
 4. Écrire le plan de travail, les coups de pouce, la fiche de suivi et l'exercice final, sur le thème choisi.
 
 ## 11. Organisation du dépôt
