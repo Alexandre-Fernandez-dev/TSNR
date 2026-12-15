@@ -255,33 +255,49 @@ Les « sept familles d'aides » de Roland Goigoux (diapositives 3 à 5) sont cit
 
 ## Bibliographie : sources repérées (15/12)
 
-Recherche en ligne à partir de la bibliographie de Bolon, du diaporama de Nice et du dossier du Cnesco. Les PDF marqués « dans `Textes/` » y ont été téléchargés. Persée et HAL bloquent les téléchargements automatiques : leurs articles sont gratuits mais à télécharger à la main.
+Recherche en ligne à partir de la bibliographie de Bolon, du diaporama de Nice, du dossier du Cnesco et de Baudrit. Les PDF marqués « dans `Textes/` » y ont été téléchargés. Persée et HAL bloquent les téléchargements automatiques : leurs articles sont gratuits mais à télécharger à la main.
+
+**État** : ✅ lu et annoté · 📖 lu · ⏳ à lire, accès trouvé · 🔍 accès à trouver. Un clic sur « Lu » mène à la note de lecture.
+
+**Bilan au 15/12** : 4 textes lus et annotés, 3 lus, 5 à lire, 6 dont l'accès reste à trouver.
+
+### Documents de départ
+
+| État | Source | Apport pour le TSNR | Accès |
+|---|---|---|---|
+| ✅ [Lu, annoté](#bolon-2002---pédagogie-différenciée-en-mathématiques--mission-impossible-ou-défi--) | **Bolon, J. (2002)**. Pédagogie différenciée en mathématiques : mission impossible ou défi ? *Grand N*, n°69, p. 63-82 | Didactique des mathématiques : différencier à partir d'un contenu ; aides, critère de réussite | Dans `Textes/Bolon_2002_GrandN69_pedagogie_differenciee.pdf` |
+| 📖 [Lu](#cnesco--fiche-thématique--différenciation-pédagogique-) | **Cnesco**, fiche thématique « Différenciation pédagogique » | Résumé de la conférence de consensus | Dans `Textes/Cnesco_fiche_thematique_differenciation.pdf` |
+| 📖 [Lu](#ngô-maï-et-leblanc-2019---différencier-les-apprentissages-en-français-de-la-ps-au-cm2-) | **Ngô-Maï, S. et Leblanc, C. (2019)**. Différencier les apprentissages en français de la PS au CM2 (diaporama) | Peu utile : primaire, français | Dans `Textes/NgoMai_Leblanc_2019_diaporama_Nice_PS-CM2.pdf` |
 
 ### Priorité 1 : à lire et à citer
 
-| Source | Apport pour le TSNR | Accès |
-|---|---|---|
-| **Cnesco et Ifé (2017)**, synthèse des recommandations du jury | Cadre général : objectifs communs, chemins variés ; conditions du travail de groupe et du tutorat ([notes](#cnesco-2017--synthèse-des-recommandations-du-jury)) | Dans `Textes/Cnesco_2017_synthese_recommandations.pdf` |
-| **Buchs, C. (2017)**. Travail coopératif entre et avec les élèves : comment organiser l'apprentissage des élèves par petits groupes ? Note pour la conférence de consensus du Cnesco (10 p.) | Composition et structuration des îlots ; une étude en mathématiques ([notes](#buchs-2017--travail-coopératif-entre-et-avec-les-élèves)) | Dans `Textes/Buchs_2017_Cnesco_travail_cooperatif.pdf` ; [cnesco.fr](https://www.cnesco.fr/wp-content/uploads/2017/03/170313_13_Buchs.pdf) |
-| **Feyfant, A. (2016)**. La différenciation pédagogique en classe. *Dossier de veille de l'IFÉ*, n°113. ENS de Lyon (32 p.) | Revue de littérature : groupes de niveau, îlots, plan de travail, mathématiques ([notes](#feyfant-2016--la-différenciation-pédagogique-en-classe)) | Dans `Textes/Feyfant_2016_IFE113_differenciation_en_classe.pdf` ; [ENS de Lyon](https://veille-et-analyses.ens-lyon.fr/DA-Veille/113-novembre-2016.pdf) ; [HAL](https://hal.science/hal-05474296/) |
-| **Bautier, É. et Goigoux, R. (2004)**. Difficultés d'apprentissage, processus de secondarisation et pratiques enseignantes : une hypothèse relationnelle. *Revue française de pédagogie*, n°148, p. 89-100 | Sous-ajustement (tâches trop ouvertes) et surajustement (tâches simplifiées, morcelées) : grille pour concevoir les chemins | Dans `Textes/Bautier_Goigoux_2004_RFP148_secondarisation.pdf` (copie trouvée en ligne) ; [Persée](https://www.persee.fr/doc/rfp_0556-7807_2004_num_148_1_3252) |
-| **Baudrit, A. (2005)**. Apprentissage coopératif et entraide à l'école. *Revue française de pédagogie*, n°153, p. 121-149 | Note de synthèse sur l'apprentissage coopératif (origines, groupes hétérogènes) : la référence pour l'entraide | **Lu et annoté ([notes](#baudrit-2005--apprentissage-coopératif-et-entraide-à-lécole)).** Dans `Textes/Baudrit_2005_RFP153_apprentissage_cooperatif_entraide.pdf` ; [Persée](https://www.persee.fr/doc/rfp_0556-7807_2005_num_153_1_3400) |
+| État | Source | Apport pour le TSNR | Accès |
+|---|---|---|---|
+| 📖 [Lu](#cnesco-2017--synthèse-des-recommandations-du-jury) | **Cnesco et Ifé (2017)**, synthèse des recommandations du jury | Cadre général : objectifs communs, chemins variés ; conditions du travail de groupe et du tutorat | Dans `Textes/Cnesco_2017_synthese_recommandations.pdf` |
+| ✅ [Lu, annoté](#buchs-2017--travail-coopératif-entre-et-avec-les-élèves) | **Buchs, C. (2017)**. Travail coopératif entre et avec les élèves : comment organiser l'apprentissage des élèves par petits groupes ? Note pour la conférence de consensus du Cnesco (10 p.) | Composition et structuration des îlots ; une étude en mathématiques | Dans `Textes/Buchs_2017_Cnesco_travail_cooperatif.pdf` ; [cnesco.fr](https://www.cnesco.fr/wp-content/uploads/2017/03/170313_13_Buchs.pdf) |
+| ✅ [Lu, annoté](#feyfant-2016--la-différenciation-pédagogique-en-classe) | **Feyfant, A. (2016)**. La différenciation pédagogique en classe. *Dossier de veille de l'IFÉ*, n°113. ENS de Lyon (32 p.) | Revue de littérature : groupes de niveau, îlots, plan de travail, mathématiques | Dans `Textes/Feyfant_2016_IFE113_differenciation_en_classe.pdf` ; [ENS de Lyon](https://veille-et-analyses.ens-lyon.fr/DA-Veille/113-novembre-2016.pdf) ; [HAL](https://hal.science/hal-05474296/) |
+| ✅ [Lu, annoté](#baudrit-2005--apprentissage-coopératif-et-entraide-à-lécole) | **Baudrit, A. (2005)**. Apprentissage coopératif et entraide à l'école. *Revue française de pédagogie*, n°153, p. 121-149 | Note de synthèse sur l'apprentissage coopératif (origines, groupes hétérogènes) : la référence pour l'entraide | Dans `Textes/Baudrit_2005_RFP153_apprentissage_cooperatif_entraide.pdf` ; [Persée](https://www.persee.fr/doc/rfp_0556-7807_2005_num_153_1_3400) |
+| ⏳ À lire | **Bautier, É. et Goigoux, R. (2004)**. Difficultés d'apprentissage, processus de secondarisation et pratiques enseignantes : une hypothèse relationnelle. *Revue française de pédagogie*, n°148, p. 89-100 | Sous-ajustement (tâches trop ouvertes) et surajustement (tâches simplifiées, morcelées) : grille pour concevoir les chemins | Dans `Textes/Bautier_Goigoux_2004_RFP148_secondarisation.pdf` (copie trouvée en ligne) ; [Persée](https://www.persee.fr/doc/rfp_0556-7807_2004_num_148_1_3252) |
 
 ### Priorité 2 : pour approfondir
 
-| Source | Apport | Accès |
-|---|---|---|
-| **Butlen, D. et Pézard, M. (1992)**. Situations d'aide aux élèves en difficulté et gestion de classe associée. *Grand N*, n°50, p. 29-58 (Publimath la date de 1991) | Le dispositif complet résumé par Bolon : aides, entretiens, gestion de classe (CE2) | Dans `Textes/Butlen_Pezard_1992_GrandN50_situations_aide.pdf` ; [IREM de Grenoble](https://irem.univ-grenoble-alpes.fr/revues/grand-n/consultation/numero-50-grand-n/4-situations-d-aide-aux-eleves-en-difficulte-et-gestion-de-classe-associee--528098.kjsp) |
-| **Cnesco (2017)**, recommandations complètes du jury : R13 « Faire coopérer les élèves… », R15 « Organiser un tutorat entre élèves… » | Version longue de la synthèse | [cnesco.fr](https://www.cnesco.fr/wp-content/uploads/2017/03/CCDifferenciation_recommandations.pdf) |
-| **Cnesco (2017)**, recueil des notes d'experts, dont une partie sur le tutorat entre élèves | Pour le tutorat | [cnesco.fr](https://www.cnesco.fr/wp-content/uploads/2017/03/170329_Notes_experts.pdf) |
-| **Baudrit, A. (2007)**. Tutorat entre pairs : les processus de régulation mis en œuvre par les élèves. In L. Allal et L. Mottier Lopez (dir.), *Régulation des apprentissages en situation scolaire et en formation*, p. 113-127. De Boeck | Ce que font les élèves quand ils s'aident | [Cairn](https://www.cairn.info/regulation-des-apprentissages-en-situation-scolair--9782804153144-page-113.htm), sans doute payant (accès par la bibliothèque de l'INSPÉ ?) |
-| « Tutorat et apprentissage coopératif au collège », *Carrefours de l'éducation*, 2009/1, p. 53 et suivantes (auteur non vérifié) | Le même sujet, au collège | [Cairn](https://www.cairn.info/revue-carrefours-de-l-education-2009-1-page-53.htm), accès à vérifier |
+| État | Source | Apport | Accès |
+|---|---|---|---|
+| ⏳ À lire | **Butlen, D. et Pézard, M. (1992)**. Situations d'aide aux élèves en difficulté et gestion de classe associée. *Grand N*, n°50, p. 29-58 (Publimath la date de 1991) | Le dispositif complet résumé par Bolon : aides, entretiens, gestion de classe (CE2) | Dans `Textes/Butlen_Pezard_1992_GrandN50_situations_aide.pdf` ; [IREM de Grenoble](https://irem.univ-grenoble-alpes.fr/revues/grand-n/consultation/numero-50-grand-n/4-situations-d-aide-aux-eleves-en-difficulte-et-gestion-de-classe-associee--528098.kjsp) |
+| ⏳ À lire | **Cnesco (2017)**, recommandations complètes du jury : R13 « Faire coopérer les élèves… », R15 « Organiser un tutorat entre élèves… » | Version longue de la synthèse | [cnesco.fr](https://www.cnesco.fr/wp-content/uploads/2017/03/CCDifferenciation_recommandations.pdf) |
+| ⏳ À lire | **Cnesco (2017)**, recueil des notes d'experts, dont une partie sur le tutorat entre élèves | Pour le tutorat | [cnesco.fr](https://www.cnesco.fr/wp-content/uploads/2017/03/170329_Notes_experts.pdf) |
+| ⏳ À lire | **Webb, N. M., Farivar, S. et Mastergeorge, A. M. (2002)**. Productive helping in cooperative groups. *Theory into Practice*, 41(1), p. 13-20 (cité par Baudrit) | Comment obtenir une aide qui explique ; article court et pratique, en anglais | Revue en ligne (Taylor & Francis), accès à vérifier |
+| 🔍 Accès à trouver | **Baudrit, A. (2007)**. Tutorat entre pairs : les processus de régulation mis en œuvre par les élèves. In L. Allal et L. Mottier Lopez (dir.), *Régulation des apprentissages en situation scolaire et en formation*, p. 113-127. De Boeck | Ce que font les élèves quand ils s'aident | [Cairn](https://www.cairn.info/regulation-des-apprentissages-en-situation-scolair--9782804153144-page-113.htm), sans doute payant (accès par la bibliothèque de l'INSPÉ ?) |
+| 🔍 Accès à trouver | « Tutorat et apprentissage coopératif au collège », *Carrefours de l'éducation*, 2009/1, p. 53 et suivantes (auteur non vérifié) | Le même sujet, au collège | [Cairn](https://www.cairn.info/revue-carrefours-de-l-education-2009-1-page-53.htm), accès à vérifier |
+| 🔍 Accès à trouver | **Marchive, A. (1997)**. L'interaction de tutelle entre pairs : approche psychologique et usage didactique. *Psychologie & éducation*, n°30, p. 29-42 (cité par Baudrit) | L'entraide entre élèves, en français, avec un regard didactique | Pas cherché en ligne |
 
 ### Priorité 3 : déjà résumées par Bolon, difficiles d'accès
 
-- **Julo, J. (2001)**. Aider à résoudre des problèmes : pourquoi ? comment ? quand ? *Actes du XXVIIe colloque COPIRELEM* (Chamonix, 2000), p. 9-28. IREM de Grenoble. Pas trouvé en ligne ([notice Publimath](https://publimath.univ-irem.fr/biblio/IWO01001.htm)).
-- **Charnay, R., Douaire, J., Guillaume, J.-C. et Valentin, D. (ERMEL) (1995)**. *Chacun, tous… différemment ! Différenciation en mathématiques au cycle des apprentissages*. INRP, 178 p. Livre (GS-CE1), épuisé ; en bibliothèque universitaire.
-- **Butlen, D. et Masselot, P. (1998)**, dans COPIRELEM, *Documents pour la formation des professeurs d'école*, tome VI. Pas trouvé en ligne.
+| État | Source | Accès |
+|---|---|---|
+| 🔍 Accès à trouver | **Julo, J. (2001)**. Aider à résoudre des problèmes : pourquoi ? comment ? quand ? *Actes du XXVIIe colloque COPIRELEM* (Chamonix, 2000), p. 9-28. IREM de Grenoble | Pas trouvé en ligne ([notice Publimath](https://publimath.univ-irem.fr/biblio/IWO01001.htm)) |
+| 🔍 Accès à trouver | **Charnay, R., Douaire, J., Guillaume, J.-C. et Valentin, D. (ERMEL) (1995)**. *Chacun, tous… différemment ! Différenciation en mathématiques au cycle des apprentissages*. INRP, 178 p. | Livre (GS-CE1), épuisé ; en bibliothèque universitaire |
+| 🔍 Accès à trouver | **Butlen, D. et Masselot, P. (1998)**, dans COPIRELEM, *Documents pour la formation des professeurs d'école*, tome VI | Pas trouvé en ligne |
 
 ---
 
