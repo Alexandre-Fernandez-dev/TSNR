@@ -1,5 +1,7 @@
 # Cours INSPE du 1er décembre — La différenciation pédagogique
 
+[Accueil](../README.md) · [Cadrage et choix du sujet](../1_Cadrage/Cadrage_et_choix_du_sujet.md) · **Cours du 01/12** · [Notes de lecture](../2_Recherches/Notes_de_lecture.md)
+
 Résumé du cours de ce matin, pour préparer la problématique de notre projet de groupe.
 Supports : diaporama « Différenciation pédagogique — plan de travail » et document Éduscol *La différenciation pédagogique* (mathématiques, cycle 4, 2016), à lire pour la prochaine fois.
 
@@ -92,3 +94,7 @@ Supports : diaporama « Différenciation pédagogique — plan de travail » et 
 - Laisser l'élève choisir son parcours, avec une table d'appui, favorise-t-il son autonomie et son sentiment d'efficacité ?
 - Quel rôle pour le professeur pendant une séance de plan de travail : circuler, réorienter, corriger les exercices clés ?
 - Comment éviter que les élèves en difficulté aient plus de travail que les autres dans un parcours différencié ?
+
+---
+
+[Accueil](../README.md) · [Cadrage et choix du sujet](../1_Cadrage/Cadrage_et_choix_du_sujet.md) · **Cours du 01/12** · [Notes de lecture](../2_Recherches/Notes_de_lecture.md)

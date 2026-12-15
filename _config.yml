@@ -1,0 +1,11 @@
+# Site web du dépôt (GitHub Pages). À activer une fois sur github.com :
+# Settings > Pages > Build and deployment > Source « Deploy from a branch » > main, / (root) > Save.
+# Adresse : https://alexandre-fernandez-dev.github.io/TSNR/
+# Le README devient la page d'accueil ; les liens vers les .md deviennent des liens entre pages.
+title: "TSNR : la différenciation pédagogique en îlots"
+description: "Dossier de travail du groupe — DIU 50 mathématiques, INSPÉ de Créteil, 2026-2027"
+theme: jekyll-theme-cayman
+lang: fr
+exclude:
+  - CLAUDE.md
+  - 2_Recherches/Annotation/

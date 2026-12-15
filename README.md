@@ -6,6 +6,8 @@ Dossier de travail d'Alexandre pour le TSNR (Travail Scientifique de Nature Réf
 
 > **Usage de l'IA.** Ce dossier est préparé avec l'aide de Claude (IA générative, Anthropic) : recherche de sources, notes de lecture, annotation des articles, synthèse. Le cadrage demande de déclarer cet usage dans le TSNR. Les citations sont relevées dans les textes d'origine, avec leur page.
 
+**Les pages du dossier** : **Accueil** · [Cadrage et choix du sujet](1_Cadrage/Cadrage_et_choix_du_sujet.md) · [Cours du 01/12](1_Cadrage/Cours_differenciation_01-12_resume.md) · [Notes de lecture](2_Recherches/Notes_de_lecture.md)
+
 ## Sommaire
 
 1. [Le sujet](#1-le-sujet)
@@ -18,13 +20,14 @@ Dossier de travail d'Alexandre pour le TSNR (Travail Scientifique de Nature Réf
 8. [Bibliographie](#8-bibliographie)
 9. [Calendrier](#9-calendrier)
 10. [Prochaines étapes](#10-prochaines-étapes)
-11. [Organisation du dépôt](#11-organisation-du-dépôt)
+11. [Les pages du dossier](#11-les-pages-du-dossier)
 
 ## 1. Le sujet
 
 **La différenciation pédagogique dans un TD en îlots, avec un plan de travail.**
 
 - Problématique donnée le 15/12 : « Comment mettre en œuvre une différenciation pédagogique par des îlots au sein d'un TD ? »
+  - Le mot « hétérogènes » sort de la question, mais **les îlots resteront hétérogènes**. Seule leur composition reste à discuter : très hétérogènes, ou à hétérogénéité restreinte ([partie 7](#7-à-discuter-avec-le-groupe)).
 - Différencier, c'est faire atteindre **les mêmes apprentissages par des chemins différents**.
   - IGEN (1980), citée par Feyfant (2016) : permettre à des élèves hétérogènes « d'atteindre par des voies différentes des objectifs communs ».
   - Cnesco (2017, p. 3) : « proposer une palette diversifiée de manières d'arriver au résultat, sans pour autant abaisser le niveau des tâches demandées ».
@@ -128,7 +131,7 @@ C'est le point le plus important.
 
 ### Il y a aide et aide
 
-D'après Baudrit (2005), une synthèse de recherches menées surtout à l'école et au collège, dont plusieurs en mathématiques.
+D'après [Baudrit (2005)](2_Recherches/Notes_de_lecture.md#baudrit-2005--apprentissage-coopératif-et-entraide-à-lécole), une synthèse de recherches menées surtout à l'école et au collège, dont plusieurs en mathématiques.
 
 - **Aide qui explique ou aide qui donne la réponse** : en mathématiques, seule la première fait progresser. Pour les élèves faibles, une aide qui donne la réponse « n'a pratiquement pas d'effets » (p. 132).
 - **Bien demander compte autant** : il faut une demande qui dit clairement ce qu'on ne comprend pas. Au collège, peu d'élèves insistent jusqu'à obtenir une explication ; d'autres demandent la réponse ou copient (p. 127).
@@ -162,11 +165,11 @@ D'après Baudrit (2005), une synthèse de recherches menées surtout à l'école
 
 **Lus et annotés**
 
-- Bolon, J. (2002). Pédagogie différenciée en mathématiques : mission impossible ou défi ? *Grand N*, 69, 63-82. IREM de Grenoble.
-- Buchs, C. (2017). *Travail coopératif entre et avec les élèves : comment organiser l'apprentissage des élèves par petits groupes ?* Note pour la conférence de consensus du Cnesco. [PDF](https://www.cnesco.fr/wp-content/uploads/2017/03/170313_13_Buchs.pdf)
-- Feyfant, A. (2016). La différenciation pédagogique en classe. *Dossier de veille de l'IFÉ*, 113. ENS de Lyon. [PDF](https://veille-et-analyses.ens-lyon.fr/DA-Veille/113-novembre-2016.pdf)
-- Baudrit, A. (2005). Apprentissage coopératif et entraide à l'école. *Revue française de pédagogie*, 153, 121-149. [Persée](https://www.persee.fr/doc/rfp_0556-7807_2005_num_153_1_3400)
-- Cnesco et Ifé (2017). *Des recommandations pour une différenciation pédagogique efficace orientée vers la réussite de tous les élèves*. Synthèse des recommandations du jury de la conférence de consensus (lu, non annoté).
+- Bolon, J. (2002). Pédagogie différenciée en mathématiques : mission impossible ou défi ? *Grand N*, 69, 63-82. IREM de Grenoble. [Notes](2_Recherches/Notes_de_lecture.md#bolon-2002---pédagogie-différenciée-en-mathématiques--mission-impossible-ou-défi--)
+- Buchs, C. (2017). *Travail coopératif entre et avec les élèves : comment organiser l'apprentissage des élèves par petits groupes ?* Note pour la conférence de consensus du Cnesco. [PDF](https://www.cnesco.fr/wp-content/uploads/2017/03/170313_13_Buchs.pdf) [Notes](2_Recherches/Notes_de_lecture.md#buchs-2017--travail-coopératif-entre-et-avec-les-élèves)
+- Feyfant, A. (2016). La différenciation pédagogique en classe. *Dossier de veille de l'IFÉ*, 113. ENS de Lyon. [PDF](https://veille-et-analyses.ens-lyon.fr/DA-Veille/113-novembre-2016.pdf) [Notes](2_Recherches/Notes_de_lecture.md#feyfant-2016--la-différenciation-pédagogique-en-classe)
+- Baudrit, A. (2005). Apprentissage coopératif et entraide à l'école. *Revue française de pédagogie*, 153, 121-149. [Persée](https://www.persee.fr/doc/rfp_0556-7807_2005_num_153_1_3400) [Notes](2_Recherches/Notes_de_lecture.md#baudrit-2005--apprentissage-coopératif-et-entraide-à-lécole)
+- Cnesco et Ifé (2017). *Des recommandations pour une différenciation pédagogique efficace orientée vers la réussite de tous les élèves*. Synthèse des recommandations du jury de la conférence de consensus (lu, non annoté). [Notes](2_Recherches/Notes_de_lecture.md#cnesco-2017--synthèse-des-recommandations-du-jury)
 
 **À lire ensuite**
 
@@ -195,18 +198,12 @@ Le calendrier complet (avec PIX EDU) et trois dates à vérifier : [Cadrage et c
 3. Lire Bautier et Goigoux (2004), puis Webb, Farivar et Mastergeorge (2002).
 4. Écrire le plan de travail, les coups de pouce, la fiche de suivi et l'exercice final, sur le thème choisi.
 
-## 11. Organisation du dépôt
+## 11. Les pages du dossier
 
-```
-README.md                  cette synthèse
-CLAUDE.md                  consignes pour Claude Code
-1_Cadrage/
-  Cadrage_et_choix_du_sujet.md           ce qu'on attend du TSNR, calendrier, entraide ou différenciation
-  Cours_differenciation_01-12_resume.md  résumé du cours du 01/12
-  Notes_echeances.md                     notes rapides sur les échéances
-2_Recherches/
-  Notes_de_lecture.md      notes de lecture détaillées et bibliographie
-  Annotation/              script qui surligne et commente les articles en PDF
-```
+- [Cadrage et choix du sujet](1_Cadrage/Cadrage_et_choix_du_sujet.md) : ce qu'on attend du TSNR, entraide ou différenciation, calendrier complet.
+- [Résumé du cours du 01/12](1_Cadrage/Cours_differenciation_01-12_resume.md) : le cours de l'INSPÉ sur la différenciation et le plan de travail.
+- [Notes de lecture](2_Recherches/Notes_de_lecture.md) : une note par texte, avec les pages et les citations, puis la bibliographie.
+- [Notes rapides sur les échéances](1_Cadrage/Notes_echeances.md).
+- [Le script d'annotation](https://github.com/Alexandre-Fernandez-dev/TSNR/tree/main/2_Recherches/Annotation) (sur GitHub) : il surligne et commente les articles en PDF.
 
 Les articles en PDF, leurs versions annotées et les documents de l'INSPÉ ne sont pas publiés ici (droits des auteurs, documents internes). Les PDF annotés sont sur le Drive du groupe : lien dans le groupe WhatsApp.

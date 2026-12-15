@@ -1,11 +1,13 @@
 # TSNR — Cadrage et choix du sujet (15/12/2026)
 
+[Accueil](../README.md) · **Cadrage et choix du sujet** · [Cours du 01/12](../1_Cadrage/Cours_differenciation_01-12_resume.md) · [Notes de lecture](../2_Recherches/Notes_de_lecture.md)
+
 Synthèse des documents de cadrage de l'INSPÉ (non publiés ici) et du choix du sujet. Résumé : [README](../README.md).
 Décision du 15/12 : **pas de fusion avec PIX EDU**, qui fera l'objet d'un sujet séparé.
 
 ## Problématique et consignes (15/12)
 
-- **Problématique reformulée** : « Comment mettre en œuvre une différenciation pédagogique par des îlots au sein d'un TD ? ». « Hétérogènes » et « tout en favorisant les apprentissages de chaque élève » disparaissent.
+- **Problématique reformulée** : « Comment mettre en œuvre une différenciation pédagogique par des îlots au sein d'un TD ? ». « Hétérogènes » et « tout en favorisant les apprentissages de chaque élève » disparaissent de la formulation. **Les îlots resteront hétérogènes** : le mot n'est plus dans la question, mais la composition des îlots reste à discuter (très hétérogènes ou à hétérogénéité restreinte).
 - **Un thème mathématique commun est exigé**, par exemple le calcul littéral, ou la géométrie et la démonstration. Le contenu mathématique compte pour ce sujet. Le groupe compte deux professeurs de lycée et une professeure de collège : le thème doit convenir aux deux niveaux. C'est aussi l'idée centrale de Bolon (2002, p. 70 et 74) : on différencie à partir d'un contenu, pas avec un dispositif seul.
 - **Plan de travail, îlots** : ce sont deux options compatibles. Le plan de travail peut se faire en îlots.
 - **Question posée : le sujet est-il la gestion de l'hétérogénéité, ou plutôt l'entraide ?** Elle est tranchée plus bas :
@@ -88,4 +90,8 @@ Une question pour trancher dans le groupe : **que veut-on pouvoir affirmer le 30
 Les documents ne sont pas d'accord sur trois dates (à vérifier auprès des formateurs) :
 - **Date de l'oral TSNR.** Le cadrage du portfolio dit « mardi 31 mars ». Or le 31 mars 2027 est un mercredi : la date vient sans doute de l'an dernier. Le diaporama de présentation dit mardi 30 mars.
 - **Date limite pour la fusion.** Le cadrage du portfolio dit « avant le 9 décembre » à un endroit et « avant le 15 décembre » à un autre.
-- **Analyse d'évaluation.** `Notes_echeances.md` dit « fin février ». Le cadrage écrit du portfolio dit « avant le 8 février 2027 ».
+- **Analyse d'évaluation.** Les [notes rapides sur les échéances](Notes_echeances.md) disent « fin février ». Le cadrage écrit du portfolio dit « avant le 8 février 2027 ».
+
+---
+
+[Accueil](../README.md) · **Cadrage et choix du sujet** · [Cours du 01/12](../1_Cadrage/Cours_differenciation_01-12_resume.md) · [Notes de lecture](../2_Recherches/Notes_de_lecture.md)
