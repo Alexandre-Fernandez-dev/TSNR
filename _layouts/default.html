@@ -4,13 +4,16 @@
     <meta charset="UTF-8">
 {% seo %}
     <script>
-      // Couleur choisie par le visiteur (bouton ◐ de la barre), appliquée avant l'affichage.
+      // Couleur appliquée avant l'affichage : le choix fait avec le bouton ◐ s'il y en a un,
+      // sinon le réglage clair/sombre de l'appareil du visiteur.
       (function () {
-        try {
-          var t = localStorage.getItem('tsnr-couleur');
-          var connues = ['{{ site.couleurs.clair }}', '{{ site.couleurs.sombre }}'];
-          if (t && connues.indexOf(t) !== -1) document.documentElement.setAttribute('data-theme', t);
-        } catch (e) {}
+        var t = null, connues = ['{{ site.couleurs.clair }}', '{{ site.couleurs.sombre }}'];
+        try { t = localStorage.getItem('tsnr-couleur'); } catch (e) {}
+        if (t && connues.indexOf(t) !== -1) {
+          document.documentElement.setAttribute('data-theme', t);
+        } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          document.documentElement.setAttribute('data-theme', '{{ site.couleurs.sombre }}');
+        }
       })();
     </script>
     <link rel="preconnect" href="https://fonts.gstatic.com">
@@ -70,6 +73,7 @@
         });
 
         // 2. Bouton ◐ : passe du thème clair au thème sombre et inversement ; choix gardé dans le navigateur.
+        //    Sans choix enregistré, le site suit le réglage de l'appareil, même s'il change en cours de lecture.
         var bascule = document.querySelector('.bascule'), meta = document.querySelector('meta[name="theme-color"]');
         var clair = bascule.getAttribute('data-clair'), sombre = bascule.getAttribute('data-sombre');
         function appliquer(id) {
@@ -86,6 +90,18 @@
           appliquer(id);
           try { localStorage.setItem('tsnr-couleur', id); } catch (e) {}
         });
+        function choixEnregistre() {
+          try {
+            var t = localStorage.getItem('tsnr-couleur');
+            return t === clair || t === sombre;
+          } catch (e) { return false; }
+        }
+        if (window.matchMedia) {
+          var appareilSombre = window.matchMedia('(prefers-color-scheme: dark)');
+          var suivreAppareil = function (e) { if (!choixEnregistre()) appliquer(e.matches ? sombre : clair); };
+          if (appareilSombre.addEventListener) appareilSombre.addEventListener('change', suivreAppareil);
+          else if (appareilSombre.addListener) appareilSombre.addListener(suivreAppareil);
+        }
 
         // 3. Sommaire sur le côté (grands écrans) : titres de niveau 2, et de niveau 3 sous la partie lue.
         var titres = Array.prototype.filter.call(contenu.querySelectorAll('h2[id], h3[id]'), function (h) {
