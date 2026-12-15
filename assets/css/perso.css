@@ -47,7 +47,7 @@ body { color: #3f474b; }
 }
 
 /* Encadré (avertissement sur l'IA). */
-.main-content blockquote { padding: .7rem 1rem; border-left: .3rem solid #159957; border-radius: 0 .3rem .3rem 0;
+.main-content blockquote { margin: 1rem 0; padding: .7rem 1rem; border-left: .3rem solid #159957; border-radius: 0 .3rem .3rem 0;
                            background-color: #f1f8f4; color: #3f474b; }
 
 /* Chemins de fichiers : plus discrets, coupés proprement. */
