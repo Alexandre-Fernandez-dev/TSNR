@@ -1,0 +1,57 @@
+/* Retouches du thème Cayman pour le site du TSNR (chargé après style.css par _layouts/default.html). */
+
+/* Barre du haut : nom du dossier et pages, sur une seule ligne, fixée en haut. */
+html { scroll-padding-top: 3.5rem; }
+.barre { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: .5rem 1rem;
+         padding: .4rem 1.25rem; background-color: #155799;
+         background-image: linear-gradient(120deg, #155799, #159957); box-shadow: 0 1px 4px rgba(0,0,0,.25); }
+.barre .marque { margin-right: auto; color: #fff; font-weight: 700; white-space: nowrap; text-decoration: none; }
+.barre .marque:hover { text-decoration: none; opacity: .9; }
+.barre ul { display: flex; gap: .25rem; margin: 0; padding: 0; list-style: none; }
+.barre ul a { display: block; padding: .3rem .7rem; border-radius: .3rem; font-size: .95rem; white-space: nowrap;
+              color: rgba(255,255,255,.92); text-decoration: none; }
+.barre ul a:hover { background: rgba(255,255,255,.18); color: #fff; text-decoration: none; }
+.barre ul a.actif { background: #fff; color: #155799; font-weight: 700; }
+.court { display: none; }
+@media screen and (max-width: 64em) { .long { display: none; } .court { display: inline; } }
+@media screen and (max-width: 46em) {
+  .barre { justify-content: center; padding: .35rem .4rem; }
+  .barre .marque { display: none; }
+  .barre ul a { padding: .3rem .6rem; }
+}
+
+/* Colonne de texte : moins de marges sur les côtés, texte plus foncé. */
+body { color: #3f474b; }
+.main-content { margin: 0 auto; }
+@media screen and (min-width: 64em) { .main-content { max-width: 62rem; padding: 1.5rem 2rem 2rem; font-size: 1.05rem; } }
+@media screen and (min-width: 42em) and (max-width: 64em) { .main-content { padding: 1.5rem 1.75rem 2rem; font-size: 1.05rem; } }
+@media screen and (max-width: 42em) { .main-content { padding: 1rem .9rem 1.5rem; } }
+
+/* Titres : le titre de la page est le seul grand titre. */
+.main-content h1 { margin-top: .5rem; font-size: 2rem; font-weight: 700; line-height: 1.25; }
+.main-content h2 { margin-top: 2rem; }
+@media screen and (max-width: 42em) {
+  .main-content h1 { font-size: 1.55rem; }
+  .main-content h2 { font-size: 1.3rem; }
+  .main-content h3 { font-size: 1.1rem; }
+}
+
+/* Tableaux : plus compacts, lus de haut en bas, lignes alternées. */
+.main-content table { font-size: .92em; }
+.main-content table th, .main-content table td { padding: .45rem .7rem; vertical-align: top; }
+.main-content table th { background-color: #eef3f7; text-align: left; }
+.main-content table tr:nth-child(even) td { background-color: #f8fafb; }
+@media screen and (max-width: 42em) {
+  .main-content table { font-size: .84em; }
+  .main-content table th, .main-content table td { padding: .35rem .45rem; }
+}
+
+/* Encadré (avertissement sur l'IA). */
+.main-content blockquote { padding: .7rem 1rem; border-left: .3rem solid #159957; border-radius: 0 .3rem .3rem 0;
+                           background-color: #f1f8f4; color: #3f474b; }
+
+/* Chemins de fichiers : plus discrets, coupés proprement. */
+.main-content code { font-size: .8em; overflow-wrap: anywhere; }
+
+/* Pied de page. */
+.site-footer { font-size: .9rem; }

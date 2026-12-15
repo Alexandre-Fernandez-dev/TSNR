@@ -2,7 +2,7 @@
 
 [Accueil](../README.md) · **Cadrage et choix du sujet** · [Cours du 01/12](../1_Cadrage/Cours_differenciation_01-12_resume.md) · [Notes de lecture](../2_Recherches/Notes_de_lecture.md)
 
-Synthèse des documents de cadrage de l'INSPÉ (non publiés ici) et du choix du sujet. Résumé : [README](../README.md).
+Synthèse des documents de cadrage de l'INSPÉ (non publiés ici) et du choix du sujet. Résumé : [page d'accueil](../README.md).
 Décision du 15/12 : **pas de fusion avec PIX EDU**, qui fera l'objet d'un sujet séparé.
 
 ## Problématique et consignes (15/12)
@@ -18,7 +18,7 @@ Décision du 15/12 : **pas de fusion avec PIX EDU**, qui fera l'objet d'un sujet
 
 **Pour le thème, côté 2nde** (d'après la progression de 2nde d'Alexandre) : les fiches calcul se font en demi-groupe, le lundi, ce qui peut servir de « TD ».
 
-Une expérimentation fin février laisse le temps d'analyser avant l'oral du 30/03. À croiser avec les classes des autres membres du groupe (voir le [README](../README.md#2-le-thème-mathématique-commun)).
+Une expérimentation fin février laisse le temps d'analyser avant l'oral du 30/03. À croiser avec les classes des autres membres du groupe (voir la [page d'accueil](../README.md#2-le-thème-mathématique-commun)).
 
 ## Entraide ou différenciation ?
 

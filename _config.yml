@@ -4,6 +4,7 @@
 # Le README devient la page d'accueil ; les liens vers les .md deviennent des liens entre pages.
 title: "TSNR : la différenciation pédagogique en îlots"
 description: "Dossier de travail du groupe — DIU 50 mathématiques, INSPÉ de Créteil, 2026-2027"
+nom_court: "TSNR · différenciation en îlots"
 theme: jekyll-theme-cayman
 lang: fr
 exclude:
@@ -12,10 +13,14 @@ exclude:
 # Barre de navigation du site (_layouts/default.html). Une nouvelle page s'ajoute ici.
 navigation:
   - titre: Accueil
+    court: Accueil
     url: /
-  - titre: Cadrage
+  - titre: Cadrage et choix du sujet
+    court: Cadrage
     url: /1_Cadrage/Cadrage_et_choix_du_sujet.html
   - titre: Cours du 01/12
+    court: Cours
     url: /1_Cadrage/Cours_differenciation_01-12_resume.html
   - titre: Notes de lecture
+    court: Notes
     url: /2_Recherches/Notes_de_lecture.html

@@ -2,7 +2,7 @@
 
 [Accueil](../README.md) · [Cadrage et choix du sujet](../1_Cadrage/Cadrage_et_choix_du_sujet.md) · [Cours du 01/12](../1_Cadrage/Cours_differenciation_01-12_resume.md) · **Notes de lecture**
 
-Sujet (décision du 15/12/2026) : la différenciation pédagogique, au sens « mêmes apprentissages, chemins différents », dans un TD en îlots ; l'entraide est l'un des chemins. Synthèse : [README](../README.md).
+Sujet (décision du 15/12/2026) : la différenciation pédagogique, au sens « mêmes apprentissages, chemins différents », dans un TD en îlots ; l'entraide est l'un des chemins. Synthèse : [page d'accueil](../README.md).
 
 **Lectures annotées** (surlignages en couleur et notes dans la marge) : Bolon, Buchs, Feyfant et Baudrit. Elles sont partagées au groupe sur le Drive (lien dans le groupe WhatsApp), pas ici, à cause des droits des auteurs ; les liens d'accès aux articles sont dans la [bibliographie](#bibliographie--sources-repérées-1512). Elles sont produites par le [script d'annotation](https://github.com/Alexandre-Fernandez-dev/TSNR/tree/main/2_Recherches/Annotation) ; chaque texte a son fichier `passages_<nom>.py` (passages retenus et notes).
 
@@ -86,7 +86,7 @@ L'article contient de petites incohérences de dates : Rogalski 1999 ou 2000 ; J
 
 ### Pistes de problématique tirées de la lecture
 
-Ces deux pistes datent d'avant la décision du 15/12 (le sujet est la différenciation ; l'entraide est l'un des chemins). Elles sont reprises dans la problématique proposée du [README](../README.md#3-problématique-proposée) : la piste B en donne la question principale, et la piste A (l'aide donne-t-elle la réponse ?) devient un point d'analyse.
+Ces deux pistes datent d'avant la décision du 15/12 (le sujet est la différenciation ; l'entraide est l'un des chemins). Elles sont reprises dans la problématique proposée de la [page d'accueil](../README.md#3-problématique-proposée) : la piste B en donne la question principale, et la piste A (l'aide donne-t-elle la réponse ?) devient un point d'analyse.
 
 - **A.** En îlots hétérogènes, l'aide entre élèves permet-elle aux élèves fragiles de réussir **seuls** un exercice du même type, ou leur donne-t-elle seulement la réponse ?
   - Observables : nature des aides dans l'îlot (donne la réponse / montre / questionne), avec une grille ; réussite à un exercice isomorphe fait seul.
@@ -255,7 +255,7 @@ Les « sept familles d'aides » de Roland Goigoux (diapositives 3 à 5) sont cit
 
 ## Bibliographie : sources repérées (15/12)
 
-Recherche en ligne à partir de la bibliographie de Bolon, du diaporama de Nice, du dossier du Cnesco et de Baudrit. Les PDF marqués « dans `Textes/` » y ont été téléchargés. Persée et HAL bloquent les téléchargements automatiques : leurs articles sont gratuits mais à télécharger à la main.
+Recherche en ligne à partir de la bibliographie de Bolon, du diaporama de Nice, du dossier du Cnesco et de Baudrit. Les textes marqués « PDF sur le Drive » sont dans le dossier `Textes/` du Drive du groupe. Persée et HAL bloquent les téléchargements automatiques : leurs articles sont gratuits mais à télécharger à la main.
 
 **État** : ✅ lu et annoté · 📖 lu · ⏳ à lire, accès trouvé · 🔍 accès à trouver. Un clic sur « Lu » mène à la note de lecture.
 
@@ -265,25 +265,25 @@ Recherche en ligne à partir de la bibliographie de Bolon, du diaporama de Nice,
 
 | État | Source | Apport pour le TSNR | Accès |
 |---|---|---|---|
-| ✅ [Lu, annoté](#bolon-2002---pédagogie-différenciée-en-mathématiques--mission-impossible-ou-défi--) | **Bolon, J. (2002)**. Pédagogie différenciée en mathématiques : mission impossible ou défi ? *Grand N*, n°69, p. 63-82 | Didactique des mathématiques : différencier à partir d'un contenu ; aides, critère de réussite | Dans `Textes/Bolon_2002_GrandN69_pedagogie_differenciee.pdf` |
-| 📖 [Lu](#cnesco--fiche-thématique--différenciation-pédagogique-) | **Cnesco**, fiche thématique « Différenciation pédagogique » | Résumé de la conférence de consensus | Dans `Textes/Cnesco_fiche_thematique_differenciation.pdf` |
-| 📖 [Lu](#ngô-maï-et-leblanc-2019---différencier-les-apprentissages-en-français-de-la-ps-au-cm2-) | **Ngô-Maï, S. et Leblanc, C. (2019)**. Différencier les apprentissages en français de la PS au CM2 (diaporama) | Peu utile : primaire, français | Dans `Textes/NgoMai_Leblanc_2019_diaporama_Nice_PS-CM2.pdf` |
+| ✅ [Lu, annoté](#bolon-2002---pédagogie-différenciée-en-mathématiques--mission-impossible-ou-défi--) | **Bolon, J. (2002)**. Pédagogie différenciée en mathématiques : mission impossible ou défi ? *Grand N*, n°69, p. 63-82 | Didactique des mathématiques : différencier à partir d'un contenu ; aides, critère de réussite | PDF sur le Drive |
+| 📖 [Lu](#cnesco--fiche-thématique--différenciation-pédagogique-) | **Cnesco**, fiche thématique « Différenciation pédagogique » | Résumé de la conférence de consensus | PDF sur le Drive |
+| 📖 [Lu](#ngô-maï-et-leblanc-2019---différencier-les-apprentissages-en-français-de-la-ps-au-cm2-) | **Ngô-Maï, S. et Leblanc, C. (2019)**. Différencier les apprentissages en français de la PS au CM2 (diaporama) | Peu utile : primaire, français | PDF sur le Drive |
 
 ### Priorité 1 : à lire et à citer
 
 | État | Source | Apport pour le TSNR | Accès |
 |---|---|---|---|
-| 📖 [Lu](#cnesco-2017--synthèse-des-recommandations-du-jury) | **Cnesco et Ifé (2017)**, synthèse des recommandations du jury | Cadre général : objectifs communs, chemins variés ; conditions du travail de groupe et du tutorat | Dans `Textes/Cnesco_2017_synthese_recommandations.pdf` |
-| ✅ [Lu, annoté](#buchs-2017--travail-coopératif-entre-et-avec-les-élèves) | **Buchs, C. (2017)**. Travail coopératif entre et avec les élèves : comment organiser l'apprentissage des élèves par petits groupes ? Note pour la conférence de consensus du Cnesco (10 p.) | Composition et structuration des îlots ; une étude en mathématiques | Dans `Textes/Buchs_2017_Cnesco_travail_cooperatif.pdf` ; [cnesco.fr](https://www.cnesco.fr/wp-content/uploads/2017/03/170313_13_Buchs.pdf) |
-| ✅ [Lu, annoté](#feyfant-2016--la-différenciation-pédagogique-en-classe) | **Feyfant, A. (2016)**. La différenciation pédagogique en classe. *Dossier de veille de l'IFÉ*, n°113. ENS de Lyon (32 p.) | Revue de littérature : groupes de niveau, îlots, plan de travail, mathématiques | Dans `Textes/Feyfant_2016_IFE113_differenciation_en_classe.pdf` ; [ENS de Lyon](https://veille-et-analyses.ens-lyon.fr/DA-Veille/113-novembre-2016.pdf) ; [HAL](https://hal.science/hal-05474296/) |
-| ✅ [Lu, annoté](#baudrit-2005--apprentissage-coopératif-et-entraide-à-lécole) | **Baudrit, A. (2005)**. Apprentissage coopératif et entraide à l'école. *Revue française de pédagogie*, n°153, p. 121-149 | Note de synthèse sur l'apprentissage coopératif (origines, groupes hétérogènes) : la référence pour l'entraide | Dans `Textes/Baudrit_2005_RFP153_apprentissage_cooperatif_entraide.pdf` ; [Persée](https://www.persee.fr/doc/rfp_0556-7807_2005_num_153_1_3400) |
-| ⏳ À lire | **Bautier, É. et Goigoux, R. (2004)**. Difficultés d'apprentissage, processus de secondarisation et pratiques enseignantes : une hypothèse relationnelle. *Revue française de pédagogie*, n°148, p. 89-100 | Sous-ajustement (tâches trop ouvertes) et surajustement (tâches simplifiées, morcelées) : grille pour concevoir les chemins | Dans `Textes/Bautier_Goigoux_2004_RFP148_secondarisation.pdf` (copie trouvée en ligne) ; [Persée](https://www.persee.fr/doc/rfp_0556-7807_2004_num_148_1_3252) |
+| 📖 [Lu](#cnesco-2017--synthèse-des-recommandations-du-jury) | **Cnesco et Ifé (2017)**, synthèse des recommandations du jury | Cadre général : objectifs communs, chemins variés ; conditions du travail de groupe et du tutorat | PDF sur le Drive |
+| ✅ [Lu, annoté](#buchs-2017--travail-coopératif-entre-et-avec-les-élèves) | **Buchs, C. (2017)**. Travail coopératif entre et avec les élèves : comment organiser l'apprentissage des élèves par petits groupes ? Note pour la conférence de consensus du Cnesco (10 p.) | Composition et structuration des îlots ; une étude en mathématiques | PDF sur le Drive ; [cnesco.fr](https://www.cnesco.fr/wp-content/uploads/2017/03/170313_13_Buchs.pdf) |
+| ✅ [Lu, annoté](#feyfant-2016--la-différenciation-pédagogique-en-classe) | **Feyfant, A. (2016)**. La différenciation pédagogique en classe. *Dossier de veille de l'IFÉ*, n°113. ENS de Lyon (32 p.) | Revue de littérature : groupes de niveau, îlots, plan de travail, mathématiques | PDF sur le Drive ; [ENS de Lyon](https://veille-et-analyses.ens-lyon.fr/DA-Veille/113-novembre-2016.pdf) ; [HAL](https://hal.science/hal-05474296/) |
+| ✅ [Lu, annoté](#baudrit-2005--apprentissage-coopératif-et-entraide-à-lécole) | **Baudrit, A. (2005)**. Apprentissage coopératif et entraide à l'école. *Revue française de pédagogie*, n°153, p. 121-149 | Note de synthèse sur l'apprentissage coopératif (origines, groupes hétérogènes) : la référence pour l'entraide | PDF sur le Drive ; [Persée](https://www.persee.fr/doc/rfp_0556-7807_2005_num_153_1_3400) |
+| ⏳ À lire | **Bautier, É. et Goigoux, R. (2004)**. Difficultés d'apprentissage, processus de secondarisation et pratiques enseignantes : une hypothèse relationnelle. *Revue française de pédagogie*, n°148, p. 89-100 | Sous-ajustement (tâches trop ouvertes) et surajustement (tâches simplifiées, morcelées) : grille pour concevoir les chemins | PDF sur le Drive (copie trouvée en ligne) ; [Persée](https://www.persee.fr/doc/rfp_0556-7807_2004_num_148_1_3252) |
 
 ### Priorité 2 : pour approfondir
 
 | État | Source | Apport | Accès |
 |---|---|---|---|
-| ⏳ À lire | **Butlen, D. et Pézard, M. (1992)**. Situations d'aide aux élèves en difficulté et gestion de classe associée. *Grand N*, n°50, p. 29-58 (Publimath la date de 1991) | Le dispositif complet résumé par Bolon : aides, entretiens, gestion de classe (CE2) | Dans `Textes/Butlen_Pezard_1992_GrandN50_situations_aide.pdf` ; [IREM de Grenoble](https://irem.univ-grenoble-alpes.fr/revues/grand-n/consultation/numero-50-grand-n/4-situations-d-aide-aux-eleves-en-difficulte-et-gestion-de-classe-associee--528098.kjsp) |
+| ⏳ À lire | **Butlen, D. et Pézard, M. (1992)**. Situations d'aide aux élèves en difficulté et gestion de classe associée. *Grand N*, n°50, p. 29-58 (Publimath la date de 1991) | Le dispositif complet résumé par Bolon : aides, entretiens, gestion de classe (CE2) | PDF sur le Drive ; [IREM de Grenoble](https://irem.univ-grenoble-alpes.fr/revues/grand-n/consultation/numero-50-grand-n/4-situations-d-aide-aux-eleves-en-difficulte-et-gestion-de-classe-associee--528098.kjsp) |
 | ⏳ À lire | **Cnesco (2017)**, recommandations complètes du jury : R13 « Faire coopérer les élèves… », R15 « Organiser un tutorat entre élèves… » | Version longue de la synthèse | [cnesco.fr](https://www.cnesco.fr/wp-content/uploads/2017/03/CCDifferenciation_recommandations.pdf) |
 | ⏳ À lire | **Cnesco (2017)**, recueil des notes d'experts, dont une partie sur le tutorat entre élèves | Pour le tutorat | [cnesco.fr](https://www.cnesco.fr/wp-content/uploads/2017/03/170329_Notes_experts.pdf) |
 | ⏳ À lire | **Webb, N. M., Farivar, S. et Mastergeorge, A. M. (2002)**. Productive helping in cooperative groups. *Theory into Practice*, 41(1), p. 13-20 (cité par Baudrit) | Comment obtenir une aide qui explique ; article court et pratique, en anglais | Revue en ligne (Taylor & Francis), accès à vérifier |

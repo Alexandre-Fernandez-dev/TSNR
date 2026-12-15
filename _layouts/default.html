@@ -6,44 +6,27 @@
     <link rel="preconnect" href="https://fonts.gstatic.com">
     <link rel="preload" href="https://fonts.googleapis.com/css?family=Open+Sans:400,700&display=swap" as="style" type="text/css" crossorigin>
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#157878">
+    <meta name="theme-color" content="#155799">
     <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
-    <style>
-      /* Barre de navigation fixée en haut (les pages sont listées dans _config.yml, rubrique navigation). */
-      html { scroll-padding-top: 4rem; }
-      .barre-nav { position: sticky; top: 0; z-index: 10; background: #155799;
-                   background-image: linear-gradient(120deg, #155799, #159957); box-shadow: 0 1px 4px rgba(0,0,0,.25); }
-      .barre-nav ul { list-style: none; margin: 0 auto; padding: .4rem .5rem; max-width: 64rem;
-                      display: flex; flex-wrap: wrap; justify-content: center; gap: .3rem .5rem; }
-      .barre-nav a { display: block; padding: .35rem .75rem; border-radius: .3rem; font-size: .95rem;
-                     color: rgba(255,255,255,.92); text-decoration: none; }
-      .barre-nav a:hover { background: rgba(255,255,255,.18); color: #fff; text-decoration: none; }
-      .barre-nav a.actif { background: #fff; color: #155799; font-weight: 700; }
-      .page-header { padding-top: 2rem; padding-bottom: 2rem; }
-    </style>
+    <link rel="stylesheet" href="{{ '/assets/css/perso.css?v=' | append: site.github.build_revision | relative_url }}">
   </head>
   <body>
     <a id="skip-to-content" href="#content">Aller au contenu</a>
 
-    <nav class="barre-nav" aria-label="Pages du dossier">
+    <nav class="barre" aria-label="Pages du dossier">
+      <a class="marque" href="{{ '/' | relative_url }}">{{ site.nom_court }}</a>
       <ul>
         {%- for item in site.navigation %}
-        <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} class="actif" aria-current="page"{% endif %}>{{ item.titre }}</a></li>
+        <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} class="actif" aria-current="page"{% endif %}><span class="long">{{ item.titre }}</span><span class="court">{{ item.court }}</span></a></li>
         {%- endfor %}
       </ul>
     </nav>
-
-    <header class="page-header" role="banner">
-      <h1 class="project-name">{{ site.title }}</h1>
-      <h2 class="project-tagline">{{ site.description }}</h2>
-      <a href="{{ site.github.repository_url }}" class="btn">Voir sur GitHub</a>
-    </header>
 
     <main id="content" class="main-content" role="main">
       {{ content }}
 
       <footer class="site-footer">
-        <span class="site-footer-owner">Dossier de travail pour le TSNR. Sources : <a href="{{ site.github.repository_url }}">dépôt GitHub</a>.</span>
+        <span class="site-footer-owner">{{ site.description }}. Sources des pages : <a href="{{ site.github.repository_url }}">dépôt GitHub</a>.</span>
       </footer>
     </main>
 
