@@ -1,0 +1,18 @@
+# Le dépôt est public : ces fichiers restent en local (voir CLAUDE.md).
+# Retours des formateurs, brouillon du groupe et remarques sur ce brouillon
+1_Cadrage/Retours_formateurs_*.md
+3_Redaction/
+# Articles en PDF et versions annotées (droits des auteurs)
+2_Recherches/Textes/
+2_Recherches/Lectures_annotees/
+# Par précaution : aucun PDF ni document bureautique
+*.pdf
+*.docx
+*.doc
+*.odt
+*.pptx
+# Fichiers temporaires
+.~lock*
+~$*
+__pycache__/
+*.pyc
